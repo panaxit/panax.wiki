@@ -1,5 +1,8 @@
 # Comparison: Node.js + XSLT
 
+## PROCESSORS
+- http://en.wikipedia.org/wiki/XSLT#Processor_implementations
+
 ## SAXON-based
 
 ### **SAXON** (stand-alone)
@@ -16,6 +19,8 @@
 
 ### **xslty** (stand-alone)
 - https://www.npmjs.com/package/xslty
+
+## LIBXSLT-based
 
 ## OTHER
 
