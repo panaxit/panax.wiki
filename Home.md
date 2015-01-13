@@ -7,9 +7,8 @@
         - UI Generator
 2. Setup Development Environment
     - Git Repositories
-3. [Resources](/panaxit/panax/wiki/Resources)
-    - General Programming
-    - Javascript
-    - Node.js
-    - Sencha ExtJS
+3. Resources
+    - [General Programming](/panaxit/panax/wiki/General-Programming)
+    - [JavaScript](/panaxit/panax/wiki/JavaScript)
+    - [Node.js](/panaxit/panax/wiki/Node.js)
 
