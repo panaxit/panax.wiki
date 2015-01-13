@@ -1,4 +1,5 @@
-[![Node.js](http://nodejs.org/images/logos/nodejs.png)](http://nodejs.org/)
+[<img src="http://nodejs.org/images/logos/nodejs.png" height="128">](http://nodejs.org/)
+
 # GETTING STARTED
 
 ## Node.js
