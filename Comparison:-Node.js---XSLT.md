@@ -10,6 +10,7 @@
 
 ### **SAXON** (stand-alone)
 - http://saxon.sourceforge.net/
+- https://github.com/Saxonica/Saxon-CE
 
 ### **saxon-stream2**
 - https://www.npmjs.com/package/saxon-stream2
