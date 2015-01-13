@@ -1,7 +1,10 @@
 # Comparison: Node.js + XSLT
 
 ## PROCESSORS
-- http://en.wikipedia.org/wiki/XSLT#Processor_implementations
+- List: http://en.wikipedia.org/wiki/XSLT#Processor_implementations
+    - Saxon: http://www.saxonica.com/welcome/welcome.xml
+    - libxslt: http://xmlsoft.org/XSLT/
+    - MSXML: http://msdn.microsoft.com/en-us/library/ms763742.aspx
 
 ## SAXON-based
 
