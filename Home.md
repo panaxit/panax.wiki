@@ -12,7 +12,10 @@
             - SDK Designer
 2. **Setup Development Environment**
     - Git Repositories
+    - DB Configuration
+    - Setup Environments
     - Testing
+    - Deployment
 3. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
