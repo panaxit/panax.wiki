@@ -1,18 +1,11 @@
 Welcome to the PanaxUI wiki!
 
-# Getting started
-
-## Setup Development Environment
-
-### Git Repositories
-
-# Resources
-
-## General Programming
-
-## Javascript
-
-## Node.js
-
-## Sencha ExtJS
+1. Getting started
+    - Setup Development Environment
+        - Git Repositories
+2. Resources
+    - General Programming
+    - Javascript
+    - Node.js
+    - Sencha ExtJS
 
