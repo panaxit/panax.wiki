@@ -2,9 +2,14 @@
 
 1. **Getting started**
     - Introduction
-    - Modules
-        - DB Engine
-        - UI Generator
+    - Panax Modules
+        - PanaxDB (vendor-specific engine)
+            - MSSQL
+        - PanaxUI (multi-device generator)
+            - Web app
+            - Mobile app
+            - Desktop app
+            - SDK Designer
 2. **Setup Development Environment**
     - Git Repositories
 3. **Resources**
