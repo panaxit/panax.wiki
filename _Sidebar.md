@@ -1,5 +1,10 @@
 #[Home](/panaxit/panax/wiki)
-###Resources
+
+### Getting Started
+
+### Setup Development Environment
+
+### Resources
 - [General Programming](/panaxit/panax/wiki/General-Programming)
 - [JavaScript](/panaxit/panax/wiki/JavaScript)
 - Testing
