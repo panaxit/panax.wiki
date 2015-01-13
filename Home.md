@@ -1,6 +1,6 @@
 # Welcome to Panax Development Wiki!
 
-1. **Getting started**
+1. **Getting Started**
     - Introduction
     - Panax Modules
         - PanaxDB (vendor-specific engine)
