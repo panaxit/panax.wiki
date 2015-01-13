@@ -16,9 +16,9 @@ Node.js website: [nodejs.org](http://nodejs.org/)
 
 ### Learning
 - [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
-- [github.com/rvagg/learnyounode](https://github.com/rvagg/learnyounode)
 - [nodeschool.io](http://nodeschool.io/)
-- ** ** **PENDING** ** ** Streams avdenture
+- [github.com/rvagg/learnyounode](https://github.com/rvagg/learnyounode)
+- [github.com/substack/stream-adventure](https://github.com/substack/stream-adventure)
 
 ### Node Package Manager (NPM)
 [npmjs.com](https://www.npmjs.com)
