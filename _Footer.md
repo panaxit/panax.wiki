@@ -1,0 +1,1 @@
+[Home](/panaxit/panax/wiki)
