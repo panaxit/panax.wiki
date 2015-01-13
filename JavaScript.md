@@ -1,4 +1,5 @@
-# Resources: JavaScript
+<img src="http://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" height="128" width="128">
+
 
 [Brief history of JavaScript](http://foorious.com/articles/brief-history-of-javascript/?js)
 
