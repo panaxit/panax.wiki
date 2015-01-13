@@ -1,4 +1,4 @@
-# JavaScript
+# Resources: JavaScript
 
 [Brief history of JavaScript](http://foorious.com/articles/brief-history-of-javascript/?js)
 
