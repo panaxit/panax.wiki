@@ -14,6 +14,9 @@
 ### **saxon-node**
 - https://www.npmjs.com/package/saxon-node
 
+### **xslty** (stand-alone)
+- https://www.npmjs.com/package/xslty
+
 ## OTHER
 
 ### **node_xslt** (based on libxml2)
@@ -33,9 +36,6 @@ Dependencies:
 
 ### **xslt4node**
 - https://www.npmjs.com/package/xslt4node
-
-### **xslty** (stand-alone)
-- https://www.npmjs.com/package/xslty
 
 ### **node-libxslt**
 - https://github.com/albanm/node-libxslt
