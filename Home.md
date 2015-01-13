@@ -11,4 +11,6 @@
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
     - [Node.js](/panaxit/panax/wiki/Node.js)
+        - [MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
+        - [XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
 
