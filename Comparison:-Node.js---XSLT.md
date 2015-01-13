@@ -1,6 +1,6 @@
 # Comparison: Node.js + XSLT
 
-## ***node_xqlt*** (based on libxml2)
+## **node_xslt** (based on libxml2)
 - <https://github.com/bsuh/node_xslt>
 - <https://www.npmjs.com/package/node_xslt>
 
