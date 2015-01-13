@@ -12,11 +12,11 @@
 - http://saxon.sourceforge.net/
 - https://github.com/Saxonica/Saxon-CE
 
-### **saxon-stream2**
-- https://www.npmjs.com/package/saxon-stream2
-
 ### **saxon-stream**
 - https://www.npmjs.com/package/saxon-stream
+
+### **saxon-stream2**
+- https://www.npmjs.com/package/saxon-stream2
 
 ### **saxon-node**
 - https://www.npmjs.com/package/saxon-node
