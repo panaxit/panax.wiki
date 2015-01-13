@@ -2,18 +2,6 @@
 
 ### General Programming
 
-[Technical Debt](http://c2.com/cgi/wiki?TechnicalDebt)
-> _TechnicalDebt_ is a measure of how untidy or out-of-date the development work area for a product is. --DaveSmith
-
-[Separation Of Concerns](http://www.c2.com/cgi/wiki?SeparationOfConcerns)
-> _SeparationOfConcerns_ does not imply "disconnected". Database and Files are necessarily connected, but that doesn't mean they can't be separated. I'm separate from you, but we communicate.
-
-[Basics of the Unix Philosophy](http://www.faqs.org/docs/artu/ch01s06.html) _by [Eric Steven Raymond](http://www.catb.org/esr/)_
-> Write programs that do one thing and do it well. Write programs to work together. Write programs to handle text streams, because that is a universal interface.
-
-[What most young programmers need to learn](http://joostdevblog.blogspot.mx/2015/01/what-most-young-programmers-need-to.html)
-> _Self discipline_. The discipline to always write the clearest code you can, the discipline to refactor code if it becomes muddy through changes later in development, the discipline to remove unused code and add comments.
-
 ### JavaScript
 
 [Brief history of JavaScript](http://foorious.com/articles/brief-history-of-javascript/?js)
