@@ -54,9 +54,8 @@
 
 <https://www.npmjs.com/package/hapi>
 
-### XSLT
-Page: [PENDING: Node.js + XSLT: Comparison ]()
-
 ### MSSQL
 Page [Comparison: Node.js + MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
 
+### XSLT
+Page: [Comparison: Node.js + XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
