@@ -2,9 +2,10 @@
 
 ## PROCESSORS
 - List: http://en.wikipedia.org/wiki/XSLT#Processor_implementations
-    - **Saxon**: http://www.saxonica.com/welcome/welcome.xml
     - **libxslt**: http://xmlsoft.org/XSLT/
+    - **Saxon**: http://www.saxonica.com/welcome/welcome.xml
     - **MSXML**: http://msdn.microsoft.com/en-us/library/ms763742.aspx
+    - **JAXP**: http://docs.oracle.com/javase/tutorial/jaxp/
 
 ## LIBXSLT-based
 
@@ -38,13 +39,17 @@
 ### **xslty** (stand-alone)
 - https://www.npmjs.com/package/xslty
 
-## OTHER
+## JAXP
 
 ### **xslt4node** (wraps Java API for XML Processing)
 - https://www.npmjs.com/package/xslt4node
 
+## MSXML
+
 ### **msxsl.exe** Microsoft Command Line Transformation Utility (stand-alone)
 - http://www.microsoft.com/en-us/download/details.aspx?id=21714
+
+## OTHER
 
 ### **frameless.io** (BETA) (_formerly: xslt2.org_)
 - <http://frameless.io/xslt/>
