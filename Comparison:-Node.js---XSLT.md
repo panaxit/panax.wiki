@@ -6,6 +6,20 @@
     - **libxslt**: http://xmlsoft.org/XSLT/
     - **MSXML**: http://msdn.microsoft.com/en-us/library/ms763742.aspx
 
+## LIBXSLT-based
+
+### **libxslt** (depends on libxmljs)
+- https://www.npmjs.com/package/libxslt
+- https://github.com/albanm/node-libxslt
+
+### **node_xslt** (depends on libxml2)
+- <https://github.com/bsuh/node_xslt>
+- <https://www.npmjs.com/package/node_xslt>
+
+### **libxsltjs** (inspired by node_xslt)
+- https://www.npmjs.com/package/libxsltjs
+- https://github.com/RobeeeJay/libxsltjs
+
 ## SAXON-based
 
 ### **SAXON** (stand-alone)
@@ -23,20 +37,6 @@
 
 ### **xslty** (stand-alone)
 - https://www.npmjs.com/package/xslty
-
-## LIBXSLT-based
-
-### **libxslt** (depends on libxmljs)
-- https://www.npmjs.com/package/libxslt
-- https://github.com/albanm/node-libxslt
-
-### **node_xslt** (depends on libxml2)
-- <https://github.com/bsuh/node_xslt>
-- <https://www.npmjs.com/package/node_xslt>
-
-### **libxsltjs** (inspired by node_xslt)
-- https://www.npmjs.com/package/libxsltjs
-- https://github.com/RobeeeJay/libxsltjs
 
 ## OTHER
 
