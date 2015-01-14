@@ -39,15 +39,16 @@ Dependencies:
 - node-gyp
 - ...
 
+### **libxslt**
+- https://www.npmjs.com/package/libxslt
+- https://github.com/albanm/node-libxslt
+
 ### **libxsltjs**
-- http://www.robeesworld.com/blog/65/xslt-node-js-0-10-native-modules-and-memory-leaks
+- https://www.npmjs.com/package/libxsltjs
 - https://github.com/RobeeeJay/libxsltjs
 
 ### **xslt4node**
 - https://www.npmjs.com/package/xslt4node
-
-### **node-libxslt**
-- https://github.com/albanm/node-libxslt
 
 ### **msxsl.exe** Microsoft Command Line Transformation Utility (stand-alone)
 - http://www.microsoft.com/en-us/download/details.aspx?id=21714
