@@ -1,0 +1,13 @@
+# Node.js + Ext.Direct
+
+Writing an Ext.Direct Backend in Node.js
+
+## Articles
+- http://www.sencha.com/blog/writing-an-extdirect-backend-in-node-js
+
+## Module
+- https://www.npmjs.com/package/extdirect
+- https://github.com/jurisv/nodejs.extdirect
+
+# Examples
+- https://github.com/jurisv/extdirect.examples
