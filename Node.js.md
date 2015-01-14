@@ -36,10 +36,12 @@ NPM Website: [npmjs.com](https://www.npmjs.com)
 # Modules & Utilities
 
 ## Node-inspector
+> Chrome dev-tools-like for Node
 - <https://github.com/node-inspector/node-inspector>
 - <https://www.npmjs.com/package/node-inspector>
 
 ## Nodemon
+> Auto-restart node server on code changes
 - <http://nodemon.io/>
 - <https://www.npmjs.com/package/nodemon>
 
@@ -51,3 +53,5 @@ Available options for XSLT: [Node.js + XSLT](/panaxit/panax/wiki/Comparison:-Nod
 
 ## APIs
 Available options for APIs: [Node.js APIs](/panaxit/panax/wiki/Node.js-APIs)
+
+Available options for Ext.Direct: [Node.js + Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
