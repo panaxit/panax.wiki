@@ -43,20 +43,8 @@ NPM Website: [npmjs.com](https://www.npmjs.com)
 - <http://nodemon.io/>
 - <https://www.npmjs.com/package/nodemon>
 
-## Express
-- <http://expressjs.com/>
-- <https://www.npmjs.com/package/express>
-
-## Restify
-- <http://mcavage.me/node-restify/>
-- <https://www.npmjs.com/package/restify>
-
-## Hapi
-- <http://hapijs.com/>
-- <https://www.npmjs.com/package/hapi>
-
 ## MSSQL
-Page [Comparison: Node.js + MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
+[Node.js + MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
 
 ## XSLT
-Page: [Comparison: Node.js + XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
+[Node.js + XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
