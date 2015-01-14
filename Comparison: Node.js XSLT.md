@@ -1,5 +1,3 @@
-# Comparison: Node.js + XSLT
-
 ## PROCESSORS
 - List: http://en.wikipedia.org/wiki/XSLT#Processor_implementations
     - **libxslt**: http://xmlsoft.org/XSLT/
