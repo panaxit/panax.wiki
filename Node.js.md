@@ -23,7 +23,9 @@ Node.js website: [nodejs.org](http://nodejs.org/)
     - Solutions: [github.com/benoror/stream-adventure](https://github.com/benoror/stream-adventure)
 
 ## Node Package Manager (NPM)
-[npmjs.com](https://www.npmjs.com)
+> **npm** is a package manager for JavaScript, and is default for Node.js.
+
+NPM Website: [npmjs.com](https://www.npmjs.com)
 
 # Videos
 - [Ryan Dahl: Original Node.js presentation](https://www.youtube.com/watch?v=EeYvFl7li9E&list=PL37ZVnwpeshGNXb77ObNUbvax-VQ_DWJe)
