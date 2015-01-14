@@ -9,6 +9,7 @@ Tools for making a REST API with Node.js
 > Fast, unopinionated, minimalist web framework for Node.js
 
 - http://expressjs.com/
+- <https://www.npmjs.com/package/express>
 - http://geekswithblogs.net/shaunxu/archive/2012/09/17/node.js-adventure---node.js-with-sql-server.aspx
 - http://blog.akiban.com/get-restful-with-node-js/
 
@@ -17,5 +18,10 @@ Tools for making a REST API with Node.js
 > * Drawback: _No sessions supported?_
 
 - http://mcavage.me/node-restify/
+- <https://www.npmjs.com/package/restify>
 - http://blog.yojimbocorp.com/2012/09/10/ms-sql-server-driver-for-node-js-with-json-response/
 - http://weblogs.asp.net/chanderdhall/microsoft-sql-server-driver-for-nodejs-part-2
+
+## Hapi
+- <http://hapijs.com/>
+- <https://www.npmjs.com/package/hapi>
