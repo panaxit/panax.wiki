@@ -44,7 +44,10 @@ NPM Website: [npmjs.com](https://www.npmjs.com)
 - <https://www.npmjs.com/package/nodemon>
 
 ## MSSQL
-[Node.js + MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
+Available modules for MSSQL: [Node.js + MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
 
 ## XSLT
-[Node.js + XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
+Available modules for XSLT: [Node.js + XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
+
+## APIs
+Available modules for APIs: [Node.js APIs](/panaxit/panax/wiki/Node.js-APIs)
