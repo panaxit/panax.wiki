@@ -26,28 +26,21 @@
 
 ## LIBXSLT-based
 
-## OTHER
-
-### **node_xslt** (based on libxml2)
-- <https://github.com/bsuh/node_xslt>
-- <https://www.npmjs.com/package/node_xslt>
-
-Dependencies:
-- libxml2
-- libxslt
-- [python 2.x](https://www.python.org/downloads/)
-- node-gyp
-- ...
-
-### **libxslt**
+### **libxslt** (depends on libxmljs)
 - https://www.npmjs.com/package/libxslt
 - https://github.com/albanm/node-libxslt
 
-### **libxsltjs**
+### **node_xslt** (depends on libxml2)
+- <https://github.com/bsuh/node_xslt>
+- <https://www.npmjs.com/package/node_xslt>
+
+### **libxsltjs** (inspired by node_xslt)
 - https://www.npmjs.com/package/libxsltjs
 - https://github.com/RobeeeJay/libxsltjs
 
-### **xslt4node**
+## OTHER
+
+### **xslt4node** (wraps Java API for XML Processing)
 - https://www.npmjs.com/package/xslt4node
 
 ### **msxsl.exe** Microsoft Command Line Transformation Utility (stand-alone)
