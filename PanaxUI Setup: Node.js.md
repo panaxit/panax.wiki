@@ -22,7 +22,7 @@ Latest tested versions (15.01.2015):
 #### Optional: **nodemon**
     npm install -g nodemon
 
-### Local Modules (under PanaxUI folder: **PENDING**)
+### Local Modules (under PanaxUI '**node/**' folder)
 
 > _**Optional**_: Run '**npm install**' to install dependencies from package.json
 > Then skip to [bullet #3](#3. Run tests)
