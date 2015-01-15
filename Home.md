@@ -10,7 +10,7 @@
             - Mobile app
             - Desktop app
             - SDK Designer
-2. **Setup Development Environment**
+2. **Development**
     - Git Repositories
     - -DB-
     - -UI-
