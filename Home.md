@@ -14,7 +14,7 @@
     - Git Repositories
     - PanaxDB
     - PanaxUI
-        - [Setup Node.js](/panaxit/panax/wiki/UI-Setup:-Node.js)
+        - [Setup Node.js](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
     - Setup Environments
     - Testing
     - Deployment
