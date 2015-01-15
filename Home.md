@@ -2,23 +2,14 @@
 
 1. **Getting Started**
     - Introduction
-    - Panax Modules
-        - PanaxDB (vendor-specific engine)
-            - MSSQL
-        - PanaxUI (multi-output generator)
-            - Web app
-            - Mobile app
-            - Desktop app
-            - SDK Designer
-2. **Development**
-    - Git Repositories
-    - PanaxDB
-    - PanaxUI
-        - [Setup Node.js](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
-    - Setup Environments
-    - Testing
-    - Deployment
-3. **Resources**
+    - PanaxDB (vendor-specific engine)
+        - MSSQL
+    - PanaxUI (multi-output generator)
+        - Web app
+        - Mobile app
+        - Desktop app
+        - SDK Designer
+2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
     - [Node.js](/panaxit/panax/wiki/Node.js)
@@ -28,3 +19,11 @@
         - [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
     - [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
     - Testing
+3. **Development**
+    - Git Repositories
+    - PanaxDB
+    - PanaxUI
+        - [Setup Node.js](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
+    - Setup Environments
+    - Testing
+    - Deployment
