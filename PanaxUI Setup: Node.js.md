@@ -33,8 +33,8 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 #### **libxslt**
     npm install libxslt
 > Dependencies (via libxmljs < node-gyp) ([source](https://github.com/TooTallNate/node-gyp#installation)):
-> - Python v2.7 ([Windows v2.7.3](http://www.python.org/download/releases/2.7.3#download)) 
-> - GCC / [Microsoft Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
+> - Python v2.7 (Windows: [v2.7.3](http://www.python.org/download/releases/2.7.3#download)) 
+> - GCC / Windows: [Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
 
 # 3. Run tests
 
