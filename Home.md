@@ -17,8 +17,8 @@
         - [XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
         - [APIs](/panaxit/panax/wiki/Node.js-APIs)
         - [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
-    - [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
     - [[io.js|io.js]]
+    - [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
     - Testing
 3. **Development**
     - Git Repositories
