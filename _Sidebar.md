@@ -3,7 +3,7 @@
 ### Getting Started
 
 ### Development
-- -UI-
+- PanaxUI
     - [Setup Node.js](/panaxit/panax/wiki/UI-Setup:-Node.js)
 
 ### Resources
