@@ -25,7 +25,7 @@ Latest tested versions (15.01.2015):
 ### Local Modules (under PanaxUI folder: **PENDING**)
 
 > _**Optional**_: Run '**npm install**' to install dependencies from package.json
-> Then skip to [bullet #3]()
+> Then skip to [bullet #3](#3. Run tests)
 
 #### **mssql**
     npm install mssql
@@ -35,3 +35,7 @@ Latest tested versions (15.01.2015):
 > Dependencies (via libxmljs < node-gyp) ([source](https://github.com/TooTallNate/node-gyp#installation)):
 > - Python v2.7 ([Windows v2.7.3](http://www.python.org/download/releases/2.7.3#download)) 
 > - GCC / [Microsoft Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
+
+# 3. Run tests
+
+# 4. 
