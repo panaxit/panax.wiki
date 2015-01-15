@@ -8,7 +8,6 @@ Latest tested versions (15.01.2015):
 ### **Recommended:** Use NVM
 > [nvm](https://github.com/creationix/nvm) / [nvm-windows](https://github.com/coreybutler/nvm-windows)
 
-    nvm arch 32
     nvm install latest 32
     nvm use 0.10.35 32
 
