@@ -1,4 +1,4 @@
-# Welcome to Panax Dev Wiki!
+# Welcome to Panax Wiki!
 
 1. **Getting Started**
     - Introduction
