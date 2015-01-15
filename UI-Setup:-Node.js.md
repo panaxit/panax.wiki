@@ -1,0 +1,36 @@
+# 1. Install Node.js
+
+Install Node.js in the server
+
+Latest tested versions (15.01.2015): 
+> Windows 7: **v0.10.35** (**32bit**)
+
+### **Recommended:** Use NVM
+> [nvm](https://github.com/creationix/nvm) / [nvm-windows](https://github.com/coreybutler/nvm-windows)
+
+    nvm arch 32
+    nvm install latest 32
+    nvm use 0.10.35 32
+
+### **Or** direct download
+>  [nodejs.org/download](http://nodejs.org/download/)
+
+# 2. Install Modules
+
+### Global modules
+
+#### **nodemon** (optional)
+    npm install -g nodemon
+
+### Local Modules (under -UI- folder: **PENDING**)
+
+> _**Optional**_: Run '**npm install**' to install dependencies from package.json
+
+#### **mssql**
+    npm install mssql
+
+#### **libxslt**
+    npm install libxslt
+> Dependencies ([source](https://github.com/TooTallNate/node-gyp#installation)):
+> - Python v2.7 ([Windows v2.7.3](http://www.python.org/download/releases/2.7.3#download)) 
+> - GCC / [Microsoft Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
