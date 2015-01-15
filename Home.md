@@ -5,7 +5,7 @@
     - Panax Modules
         - PanaxDB (vendor-specific engine)
             - MSSQL
-        - PanaxUI (multi-device generator)
+        - PanaxUI (multi-output generator)
             - Web app
             - Mobile app
             - Desktop app
