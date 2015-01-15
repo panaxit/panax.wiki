@@ -26,5 +26,5 @@
     - PanaxUI
         - [Setup Node.js](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
     - Setup Environments
-    - Testing
+    - Unit Testing
     - Deployment
