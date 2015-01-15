@@ -2,10 +2,6 @@
 
 ### Getting Started
 
-### Development
-- PanaxUI
-    - [Setup Node.js](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
-
 ### Resources
 - [General Programming](/panaxit/panax/wiki/General-Programming)
 - [JavaScript](/panaxit/panax/wiki/JavaScript)
@@ -16,3 +12,7 @@
     - [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
 - [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
 - Testing
+
+### Development
+- PanaxUI
+    - [Setup Node.js](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
