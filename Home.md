@@ -12,7 +12,9 @@
             - SDK Designer
 2. **Setup Development Environment**
     - Git Repositories
-    - DB Configuration
+    - -DB-
+    - -UI-
+        - [Setup Node.js](/panaxit/panax/wiki/UI-Setup:-Node.js)
     - Setup Environments
     - Testing
     - Deployment
