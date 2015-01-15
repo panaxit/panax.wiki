@@ -12,7 +12,7 @@
     - [[Ext.Direct|Node.js---Ext.Direct]]
 - [[io.js|io.js]]
 - [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
-- Testing
+- Unit Testing
 
 ### Development
 - PanaxUI
