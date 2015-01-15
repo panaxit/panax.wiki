@@ -1,4 +1,4 @@
-# Welcome to Panax Wiki!
+# Welcome to Panax wiki!
 
 1. **Getting Started**
     - Introduction
