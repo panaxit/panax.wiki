@@ -18,4 +18,4 @@
 
 ### Development
 - PanaxUI
-    - [Setup panaxui-api-node](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
+    - [panaxui-api-node](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
