@@ -1,4 +1,8 @@
-# 1. Install Node.js
+# 1. Clone Git repositories
+
+...
+
+# 2. Install Node.js
 
 Install Node.js in the server
 
@@ -14,7 +18,7 @@ Install Node.js in the server
 ### **Or** direct download
 >  [nodejs.org/download](http://nodejs.org/download/)
 
-# 2. Install Modules
+# 3. Install Modules
 
 To be installed under '**panaxui/node/**' folder
 
@@ -31,7 +35,7 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 > - GCC
 >     - Windows: [Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
 
-# 3. Configure
+# 4. Configure
 
 Ajust configuration accordingly
 
@@ -51,10 +55,10 @@ Ajust configuration accordingly
 		password: '1234'
 	};
 
-# 4. Run PanaxUI server
+# 5. Run PanaxUI server
     node server
 
-# 5. Test
+# 6. Test
 
 ## Install testing modules
 
@@ -67,4 +71,4 @@ Ajust configuration accordingly
 ## Run tests
     jasmine-node spec
 
-# 5. WIP......
+# 7. WIP......
