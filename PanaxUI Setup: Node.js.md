@@ -51,7 +51,10 @@ Ajust configuration accordingly
 		password: '1234'
 	};
 
-# 4. Run tests
+# 4. Run PanaxUI server
+    node server
+
+# 5. Test
 
 ## Install testing modules
 
@@ -60,9 +63,6 @@ Ajust configuration accordingly
 
 ### **frisby** (API testing)
     npm install -g frisby
-
-## Run PanaxUI
-    node server
 
 ## Run tests
     jasmine-node spec
