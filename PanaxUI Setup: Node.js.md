@@ -31,7 +31,7 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 > - GCC
 >     - Windows: [Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
 
-# 3. Configuration
+# 3. Configure
 
 Ajust configuration accordingly
 
@@ -53,15 +53,18 @@ Ajust configuration accordingly
 
 # 4. Run tests
 
-## Testing modules
+## Install testing modules
 
 ### **jasmine-node**
     npm install -g jasmine-node
 
-### **frisby**
+### **frisby** (API testing)
     npm install -g frisby
 
-## Running tests
+## Run PanaxUI
+    node server
+
+## Run tests
     jasmine-node spec
 
 # 5. WIP......
