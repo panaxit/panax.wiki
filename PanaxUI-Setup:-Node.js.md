@@ -64,7 +64,7 @@ or
 
 ## Verify API description
 
-Open in your browser: http://localhost:3000/api
+Open in your browser: <http://localhost:3000/api>
 
 # 6. Test
 
