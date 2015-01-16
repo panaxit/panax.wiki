@@ -5,6 +5,7 @@
 ### Resources
 - [General Programming](/panaxit/panax/wiki/General-Programming)
 - [JavaScript](/panaxit/panax/wiki/JavaScript)
+- Testing
 - [Node.js](/panaxit/panax/wiki/Node.js)
     - [MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
     - [XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
@@ -12,7 +13,6 @@
     - [[Ext.Direct|Node.js---Ext.Direct]]
 - [[io.js|io.js]]
 - [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
-- Testing
 
 ### Development
 - PanaxUI
