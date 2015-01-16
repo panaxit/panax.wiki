@@ -40,6 +40,16 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 
 # 3. Run tests
 
-WIP: gulp/grunt/jasmine (npm install in previous bullet)
+### Testing modules
 
-# 4. 
+#### **jasmine-node**
+    npm install -g jasmine-node
+
+#### **frisby**
+    npm install -g frisby
+
+......**WIP**: gulp/grunt/jasmine/frisby
+
+### Run tests
+
+# 4. WIP......
