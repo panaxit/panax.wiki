@@ -16,7 +16,7 @@
 - <https://github.com/node-inspector/node-inspector>
 - <https://www.npmjs.com/package/node-inspector>
 
-## ......WIP: gulp/grunt/jasmine-node/frisby
+## ......WIP: jasmine-node/frisby/gulp/grunt
 > PENDING
 
 ## MSSQL
