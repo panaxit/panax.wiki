@@ -13,6 +13,8 @@ Tools for making a REST API with Node.js
 - http://geekswithblogs.net/shaunxu/archive/2012/09/17/node.js-adventure---node.js-with-sql-server.aspx
 - http://blog.akiban.com/get-restful-with-node-js/
 
+> Express generator: https://www.npmjs.com/package/express-generator
+
 ## Restify
 > Build correct REST web services (APIs)
 > * Drawback: _No sessions supported?_
