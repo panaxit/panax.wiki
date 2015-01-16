@@ -14,6 +14,7 @@ Tools for making a REST API with Node.js
 - http://blog.akiban.com/get-restful-with-node-js/
 
 > Express generator: https://www.npmjs.com/package/express-generator
+> > Video: https://www.youtube.com/watch?v=FqMIyTH9wSg
 
 ## Restify
 > Build correct REST web services (APIs)
