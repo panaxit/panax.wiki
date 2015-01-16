@@ -2,11 +2,11 @@
 
 1. **Getting Started**
     - Introduction
-    - PanaxDB (db engine)
-    - PanaxUI (ui generator)
-       - PanaxUI API (api middlewere)
+    - PanaxDB `[db engine]`
+    - PanaxUI `[ui generator]`
+       - PanaxUI API `[api middlewere]`
           - panaxui-api-node
-       - PanaxUI GUI (gui client)
+       - PanaxUI GUI `[gui client]`
 2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
