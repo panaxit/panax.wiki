@@ -38,7 +38,7 @@ NPM Website: [npmjs.com](https://www.npmjs.com)
 
 [What is Node.js Exactly? - a beginners introduction](http://youtu.be/pU9Q6oiQNd0)
 
-# Modules & Utilities
+# Modules
 
 ## nvm
 > Node version manager: Switch between multiple node versions
