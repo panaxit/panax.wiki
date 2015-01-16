@@ -2,8 +2,8 @@
 
 Install Node.js in the server
 
-Latest tested versions (15.01.2015): 
-> Windows 7: **v0.10.35** (**32bit**)
+> Latest tested versions (15.01.2015): 
+> - Windows 7: **v0.10.35** (**32bit**)
 
 ### **Recommended:** Use NVM
 > [nvm](https://github.com/creationix/nvm) / [nvm-windows](https://github.com/coreybutler/nvm-windows)
@@ -16,23 +16,16 @@ Latest tested versions (15.01.2015):
 
 # 2. Install Modules
 
-### Global modules
-
-#### Optional: **nodemon**
-    npm install -g nodemon
-
-### Local Modules
-
 To be installed under '**panaxui/node/**' folder
 
 _**Optional**_: Run `npm install` to install dependencies listed in package.json, then skip to [bullet #3](#3. Run tests)
 
-#### **mssql**
+### **mssql**
     npm install mssql
 
-#### **libxslt**
+### **libxslt**
     npm install libxslt
-> Dependencies (via libxmljs < node-gyp) ([source](https://github.com/TooTallNate/node-gyp#installation)):
+> **Dependencies** (via libxmljs < node-gyp) ([source](https://github.com/TooTallNate/node-gyp#installation)):
 > - Python v2.7
 >     - Windows: [v2.7.3](http://www.python.org/download/releases/2.7.3#download)
 > - GCC
@@ -40,16 +33,16 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 
 # 3. Run tests
 
-### Testing modules
+## Testing modules
 
-#### **jasmine-node**
+### **jasmine-node**
     npm install -g jasmine-node
 
-#### **frisby**
+### **frisby**
     npm install -g frisby
 
 ......**WIP**: jasmine-node/frisby/gulp/grunt
 
-### Running tests
+## Running tests
 
 # 4. WIP......
