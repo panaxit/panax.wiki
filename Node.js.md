@@ -53,6 +53,9 @@ NPM Website: [npmjs.com](https://www.npmjs.com)
 - <https://github.com/node-inspector/node-inspector>
 - <https://www.npmjs.com/package/node-inspector>
 
+## node-jasmine
+> PENDING
+
 ## MSSQL
 Available options for MSSQL: [Node.js + MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
 
