@@ -1,5 +1,3 @@
-# Comparison: Node.js + MSSQL
-
 ## Available Drivers
 
 ### Comparison ([full-article](http://www.infragistics.com/community/blogs/mihail_mateev/archive/2014/07/18/dealing-with-node-js-and-microsoft-sql-server-part-1.aspx))
