@@ -1,4 +1,4 @@
-# 1. Clone Git repositories
+# 1. Clone Git
 
 ...
 
