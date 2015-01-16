@@ -1,3 +1,5 @@
+# Tools
+
 ## nvm
 > Node version manager: Switch between multiple node versions
 - https://github.com/creationix/nvm
@@ -9,24 +11,28 @@
 ## nodemon
 > Auto-restart node server on code changes
 - <http://nodemon.io/>
-- <https://www.npmjs.com/package/nodemon>
 
 ## node-inspector
 > Interactive debugger (Chrome-dev-tools-like) for Node
 - <https://github.com/node-inspector/node-inspector>
-- <https://www.npmjs.com/package/node-inspector>
 
-## ......WIP: jasmine-node/frisby/gulp/grunt
-> PENDING
+# Testing
 
-## MSSQL
-Available options for MSSQL: [Node.js + MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
+## jasmine-node
+> Makes the jasmine spec framework available in node.js
+- https://github.com/mhevery/jasmine-node
 
-## XSLT
-Available options for XSLT: [Node.js + XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
+## frisby
+> Frisby is a REST API testing framework built on node.js and Jasmine that makes testing API endpoints easy, fast, and fun.
+- http://frisbyjs.com
 
-## APIs
-Available options for APIs: [Node.js APIs](/panaxit/panax/wiki/Node.js-APIs)
+# Building, deployment (PENDING)
+- Gulp
+- Grunt
+- Bower
 
-## Ext.Direct
-Available options for Ext.Direct: [Node.js + Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
+# Others
+- [Microsoft SQL Server](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
+- [APIs](/panaxit/panax/wiki/Node.js-APIs)
+- [XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
+- [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
