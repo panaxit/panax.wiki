@@ -31,7 +31,27 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 > - GCC
 >     - Windows: [Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
 
-# 3. Run tests
+# 3. Configuration
+
+Ajust configuration accordingly
+
+### panaxdb.js
+	exports.config = {
+		server: 'localhost',
+		database: 'demoapp',
+		user: 'sysadmin',
+		password: '1234'
+	};
+
+### panaxui.js
+	exports.config = {
+		host: 'localhost',
+		port: 3000,
+		username: 'webmaster',
+		password: '1234'
+	};
+
+# 4. Run tests
 
 ## Testing modules
 
@@ -41,8 +61,7 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 ### **frisby**
     npm install -g frisby
 
-......**WIP**: jasmine-node/frisby/gulp/grunt
-
 ## Running tests
+    jasmine-node spec
 
-# 4. WIP......
+# 5. WIP......
