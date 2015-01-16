@@ -2,13 +2,8 @@
 
 1. **Getting Started**
     - Introduction
-    - PanaxDB (vendor-specific engine)
-        - MSSQL
-    - PanaxUI (multi-output generator)
-        - Web app
-        - Mobile app
-        - Desktop app
-        - SDK Designer
+    - PanaxDB (db engine)
+    - PanaxUI (ui generator)
 2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
