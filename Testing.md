@@ -1,0 +1,23 @@
+## Unit Testing
+
+> Software testing method by which individual **units of source code** are tested to determine whether they are fit for use.
+
+Source: [Wikipedia](http://en.wikipedia.org/wiki/Unit_testing)
+
+## Test-driven Development (TDD)
+
+<img src="http://www.darwinbiler.com/wp-content/uploads/2014/03/tdd.gif" height="256" align="right">
+
+> Software development process that relies on the repetition of a very short development cycle:
+
+> 1. First the developer writes an &ndash;initially failing&ndash; automated **test** case that defines a desired improvement or new function
+> 2. Then produces the minimum amount of **code** to pass that test
+> 3. Finally **refactors** the new code to acceptable standards
+
+Source: [Wikipedia](http://en.wikipedia.org/wiki/Test-driven_development)
+
+## Jasmine
+
+> Jasmine is a **[behavior-driven development](http://en.wikipedia.org/wiki/Behavior-driven_development) framework for testing JavaScript code**. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests.
+
+Jasmine website: [jasmine.github.io](http://jasmine.github.io/)
