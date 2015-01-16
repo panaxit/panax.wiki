@@ -55,8 +55,16 @@ Ajust configuration accordingly
 		password: '1234'
 	};
 
-# 5. Run PanaxUI server
-    node server
+# 5. Run PanaxUI API server
+
+     set DEBUG=panaxui-api-node && node bin/www
+or
+
+    set DEBUG=panaxui-api-node && nodemon bin/www
+
+## Verify API description
+
+Open in your browser: http://localhost:3000/api
 
 # 6. Test
 
