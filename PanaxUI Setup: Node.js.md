@@ -48,8 +48,8 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 #### **frisby**
     npm install -g frisby
 
-......**WIP**: gulp/grunt/jasmine/frisby
+......**WIP**: jasmine-node/frisby/gulp/grunt
 
-### Run tests
+### Running tests
 
 # 4. WIP......
