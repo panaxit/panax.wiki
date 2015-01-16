@@ -1,11 +1,11 @@
-## PROCESSORS
+## Processors
 - List: http://en.wikipedia.org/wiki/XSLT#Processor_implementations
     - **libxslt**: http://xmlsoft.org/XSLT/
     - **Saxon**: http://www.saxonica.com/welcome/welcome.xml
     - **MSXML**: http://msdn.microsoft.com/en-us/library/ms763742.aspx
     - **JAXP**: http://docs.oracle.com/javase/tutorial/jaxp/
 
-## LIBXSLT-based
+## libxslt-based
 
 ### **libxslt** (depends on libxmljs)
 - https://www.npmjs.com/package/libxslt
@@ -19,7 +19,7 @@
 - https://www.npmjs.com/package/libxsltjs
 - https://github.com/RobeeeJay/libxsltjs
 
-## SAXON-based
+## Saxon-based
 
 ### **SAXON** (stand-alone)
 - http://saxon.sourceforge.net/
@@ -47,7 +47,7 @@
 ### **msxsl.exe** Microsoft Command Line Transformation Utility (stand-alone)
 - http://www.microsoft.com/en-us/download/details.aspx?id=21714
 
-## OTHER
+## Other
 
 ### **frameless.io** (BETA) (_formerly: xslt2.org_)
 - <http://frameless.io/xslt/>
