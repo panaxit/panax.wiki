@@ -53,7 +53,7 @@ NPM Website: [npmjs.com](https://www.npmjs.com)
 - <https://github.com/node-inspector/node-inspector>
 - <https://www.npmjs.com/package/node-inspector>
 
-## node-jasmine
+## ......WIP: gulp/grunt/jasmine-node/frisby
 > PENDING
 
 ## MSSQL
