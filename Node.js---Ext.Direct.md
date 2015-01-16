@@ -1,5 +1,3 @@
-# Node.js + Ext.Direct
-
 Writing an Ext.Direct Backend in Node.js
 
 ## Articles
