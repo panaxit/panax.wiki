@@ -1,5 +1,3 @@
-# Comparison: Node.js APIs
-
 Tools for making a REST API with Node.js
 
 ## Comparison
