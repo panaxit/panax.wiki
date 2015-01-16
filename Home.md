@@ -15,7 +15,7 @@
     - [[Testing|Testing]]
     - [[Node.js|Node.js]]
         - [[Videos|Node.js-Videos]]
-        - [[Videos|Node.js-Modules]]
+        - [[Modules|Node.js-Modules]]
             - [MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
             - [XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
             - [APIs](/panaxit/panax/wiki/Node.js-APIs)
