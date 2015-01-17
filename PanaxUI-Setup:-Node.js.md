@@ -15,14 +15,16 @@ Install Node.js in the server
     nvm install latest 32
     nvm use 0.10.35 32
 
-### **Or** direct download
+### **Or** directly download
 >  [nodejs.org/download](http://nodejs.org/download/)
 
 # 3. Install Modules
 
-To be installed under '**panaxui/node/**' folder
+To be installed locally under '**panaxui-api-node**' folder
 
-_**Optional**_: Run `npm install` to install dependencies listed in package.json, then skip to [bullet #3](#3. Run tests)
+_**Recommended**_: Run `npm install` to install dependencies listed in package.json, then skip to [bullet #3](#4. Configure)
+
+Module dependencies listing:
 
 ### **mssql**
     npm install mssql
@@ -35,9 +37,11 @@ _**Optional**_: Run `npm install` to install dependencies listed in package.json
 > - GCC
 >     - Windows: [Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
 
+### PENDING
+
 # 4. Configure
 
-Ajust configuration accordingly
+Adjust configuration accordingly
 
 ### panaxdb.js
 	exports.config = {
@@ -70,11 +74,14 @@ Open in your browser: <http://localhost:3000/api>
 
 ## Install testing modules
 
-### **jasmine-node**
+To be installed globally
+
+### **jasmine-node** (Unit Testing)
     npm install -g jasmine-node
 
 ### **frisby** (API testing)
     npm install -g frisby
+> \* Note: due to a bug frisby might have to be installed locally (issue link)
 
 ## Run tests
     jasmine-node spec
