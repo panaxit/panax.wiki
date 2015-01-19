@@ -1,6 +1,8 @@
 #[Home](/panaxit/panax/wiki)
 
 ### Getting Started
+- Introduction
+    - [[Service-oriented architecture|Panax-SOA]]
 
 ### Resources
 - [General Programming](/panaxit/panax/wiki/General-Programming)
