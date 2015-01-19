@@ -2,6 +2,7 @@
 
 1. **Getting Started**
     - Introduction
+       - [[Service-oriented architecture|Panax-SOA]]
     - PanaxDB `[db engine]`
     - PanaxUI `[ui generator]`
        - PanaxUI API `[api server]`
