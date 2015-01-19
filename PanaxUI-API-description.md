@@ -7,6 +7,7 @@ PARAMETERS:
 - `username`
 - `password`
 
+
 ## `/api/logout`
 > Login from the server an delete current session
 
