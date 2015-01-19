@@ -19,3 +19,4 @@
 ### Development
 - PanaxUI
     - [panaxui-api-node](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
+    - panaxui-gui-extjs5
