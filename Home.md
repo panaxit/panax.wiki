@@ -5,14 +5,14 @@
        - [[Service-oriented architecture|Panax-SOA]]
     - PanaxDB `[db engine]`
     - PanaxUI `[ui engine]`
-       - PanaxUI API `[api server]`
-          - panaxui-api-node
-          - panaxui-api-asp
-       - PanaxUI GUI `[gui client]`
-          - panaxui-gui-html5
-          - panaxui-gui-extjs4
-          - panaxui-gui-extjs5
-          - panaxui-gui-wpf
+       - API `[api server]`
+          - Node.js
+          - ASP
+       - GUI `[gui client]`
+          - HTML5
+          - ExtJS4
+          - ExtJS5
+          - WPF
 2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
@@ -29,10 +29,9 @@
 3. **Development**
     - Git Repositories
     - PanaxDB
-    - PanaxUI
-        - [panaxui-api-node](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
-            - [[API description|PanaxUI-API-description]]
-        - panaxui-gui-extjs5
+    - [[PanaxUI API Node.js|PanaxUI-Setup:-Node.js]]
+        - [[API description|PanaxUI-API-description]]
+    - PanaxUI GUI ExtJS5
     - Setup Environments
     - Building & Deployment
         - Continuous Integration
