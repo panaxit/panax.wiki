@@ -4,15 +4,38 @@
 > Login to the server an create a session
 
 PARAMETERS:
-- `username`
-- `password`
+
+    username
+    password
+
+RETURNS:
+
+    {
+        "success": true,
+        "data": {
+            "userId": "<USER_ID>"
+        }
+    }
 
 
 ## `/api/logout`
 > Login from the server an delete current session
 
+RETURNS:
+
+    {
+        "success": true
+    }
+
 ## `/api/sitemap`
 > Get sitemap for logged user
+
+RETURNS:
+
+    {
+        "success": true,
+        "data": [ <SITEMAP> ]
+    }
 
 # CRUD
 
@@ -22,16 +45,17 @@ PARAMETERS:
 > If not present create output file in filesystem
 
 PARAMETERS:
-- `catalogName`
-- `controlType`
-- `mode`
-- `lang`
-- `id`
-- `identityKey`
-- `filters`
-- `sorters`
-- `rebuild`
-- `...`
+
+    catalogName
+    controlType
+    mode
+    lang
+    id
+    identityKey
+    filters
+    sorters
+    rebuild
+    ...
 
 ## `/api/create`
 
