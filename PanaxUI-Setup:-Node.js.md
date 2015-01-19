@@ -22,7 +22,7 @@ Install Node.js in the server
 
 To be installed locally under '**panaxui-api-node**' folder
 
-_**Recommended**_: Run `npm install` to install dependencies listed in package.json, then skip to [bullet #3](#4. Configure)
+_**Recommended**_: Run `npm install` to install dependencies listed in package.json, then skip to [bullet #4](#4. Configure)
 
 Module dependencies listing:
 
