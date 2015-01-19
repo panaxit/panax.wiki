@@ -1,7 +1,7 @@
 [<img src="https://iojs.org/images/1.0.0.png" height="128">](https://iojs.org/)
 
 # io.js
-> **TL;DR:** Node.js fork to accelerate development of new features, hopefully tobe ultimately merged in Node's main source tree
+> **TL;DR:** Node.js fork to accelerate development of new features, ultimately to be merged in Node's main source tree (citation needed).
 
 io.js website: [iojs.org](https://iojs.org/)
 
