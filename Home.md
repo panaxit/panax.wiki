@@ -31,7 +31,7 @@
     - PanaxDB
     - PanaxUI
         - [panaxui-api-node](/panaxit/panax/wiki/PanaxUI-Setup:-Node.js)
-            - API description
+            - [[API description|PanaxUI-API-description]]
         - panaxui-gui-extjs5
     - Setup Environments
     - Building & Deployment
