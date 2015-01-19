@@ -4,7 +4,7 @@
     - Introduction
     - PanaxDB `[db engine]`
     - PanaxUI `[ui generator]`
-       - PanaxUI API `[api middleware]`
+       - PanaxUI API `[api server]`
           - panaxui-api-node
           - panaxui-api-asp
        - PanaxUI GUI `[gui client]`
