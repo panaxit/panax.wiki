@@ -4,7 +4,7 @@
     - Introduction
        - [[Service-oriented architecture|Panax-SOA]]
     - PanaxDB `[db engine]`
-    - PanaxUI `[ui generator]`
+    - PanaxUI `[ui engine]`
        - PanaxUI API `[api server]`
           - panaxui-api-node
           - panaxui-api-asp
