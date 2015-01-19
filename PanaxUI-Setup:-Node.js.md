@@ -39,7 +39,7 @@ _**Recommended**_: Run `npm install` to install dependencies listed in package.j
 >     - Unix: GCC
 >     - Windows: [Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
 
-### PENDING
+### PENDING MODULES...
 
 # 4. Configure
 
