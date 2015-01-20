@@ -23,7 +23,10 @@ Node.js website: [nodejs.org](http://nodejs.org/)
     - Solutions: [github.com/benoror/learnyounode](https://github.com/benoror/learnyounode)
 - [github.com/substack/stream-adventure](https://github.com/substack/stream-adventure)
     - Solutions: [github.com/benoror/stream-adventure](https://github.com/benoror/stream-adventure)
+
+#### Advanced
 - http://callbackhell.com/
+- https://blog.domenic.me/youre-missing-the-point-of-promises/
 
 ## Node Package Manager (NPM)
 > **npm** is a package manager for JavaScript, and is default for Node.js.
