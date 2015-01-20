@@ -1,4 +1,4 @@
-[<img src="http://nodejs.org/images/logos/nodejs.png" height="128">](http://nodejs.org/)
+[<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/node_logo.png" height="128">](http://nodejs.org/)
 
 # Getting Started
 
