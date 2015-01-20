@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/mssql_logo.png" height="128">
+
 ## Available Drivers
 
 ### Comparison ([full-article](http://www.infragistics.com/community/blogs/mihail_mateev/archive/2014/07/18/dealing-with-node-js-and-microsoft-sql-server-part-1.aspx))
