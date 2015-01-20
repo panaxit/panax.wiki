@@ -1,4 +1,4 @@
-<img src="http://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" height="128" width="128">
+<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/js_logo.png" height="128" width="128">
 
 Brief history of JavaScript
 > [foorious.com/articles/brief-history-of-javascript](http://foorious.com/articles/brief-history-of-javascript/?js)
