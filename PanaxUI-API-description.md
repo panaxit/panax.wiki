@@ -63,3 +63,12 @@ PARAMETERS:
 
 ## `/api/delete`
 
+# Errors
+
+RETURNS:
+
+    {
+        "success": false,
+        "message": "<ERROR_MESSAGE>"
+        "error": {<FULL_ERROR>}
+    }
