@@ -6,7 +6,7 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/Unit_testing)
 
 ## Test-driven Development (TDD)
 
-<img src="http://www.darwinbiler.com/wp-content/uploads/2014/03/tdd.gif" height="256" align="right">
+<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/tdd.gif" height="256" align="right">
 
 > Software development process that relies on the repetition of a very short development cycle:
 
@@ -18,7 +18,7 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/Test-driven_development)
 
 ## Jasmine
 
-[<img src="http://jasmine.github.io/images/jasmine-horizontal.png">](http://jasmine.github.io/)
+[<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/jasmine_logo.png">](http://jasmine.github.io/)
 
 > Jasmine is a **[behavior-driven development](http://en.wikipedia.org/wiki/Behavior-driven_development) framework for testing JavaScript code**. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests.
 
