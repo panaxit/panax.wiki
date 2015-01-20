@@ -25,6 +25,7 @@ Node.js website: [nodejs.org](http://nodejs.org/)
     - Solutions: [github.com/benoror/stream-adventure](https://github.com/benoror/stream-adventure)
 
 #### Advanced
+- https://docs.nodejitsu.com/articles/getting-started/control-flow/how-to-write-asynchronous-code
 - http://callbackhell.com/
 - https://blog.domenic.me/youre-missing-the-point-of-promises/
 
