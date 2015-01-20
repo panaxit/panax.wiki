@@ -5,8 +5,8 @@
 
 PARAMETERS:
 
-    username
-    password
+- `username`
+- `password`
 
 RETURNS:
 
@@ -46,16 +46,16 @@ RETURNS:
 
 PARAMETERS:
 
-    catalogName
-    controlType
-    mode
-    lang
-    id
-    identityKey
-    filters
-    sorters
-    rebuild
-    ...
+- `catalogName`
+- `controlType`
+- `mode`
+- `lang`
+- `id`
+- `identityKey`
+- `filters`
+- `sorters`
+- `rebuild`
+- `...`
 
 ## `/api/create`
 
