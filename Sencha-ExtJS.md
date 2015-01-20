@@ -1,4 +1,4 @@
-[![ExtJS](http://cdn.sencha.io/img/extjs/logo.png)](http://www.sencha.com/products/extjs/)
+[![ExtJS](https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/extjs_logo.png)](http://www.sencha.com/products/extjs/)
 
 # Documentation
 General: http://docs.sencha.com/
