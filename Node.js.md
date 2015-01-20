@@ -26,6 +26,8 @@ Node.js website: [nodejs.org](http://nodejs.org/)
 
 #### Advanced
 - https://docs.nodejitsu.com/articles/getting-started/control-flow/how-to-write-asynchronous-code
+    - https://docs.nodejitsu.com/articles/getting-started/control-flow/what-are-callbacks
+    - https://docs.nodejitsu.com/articles/getting-started/control-flow/what-are-event-emitters
 - http://callbackhell.com/
 - https://blog.domenic.me/youre-missing-the-point-of-promises/
 
