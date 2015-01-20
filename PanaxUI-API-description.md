@@ -19,7 +19,7 @@ RETURNS:
 
 
 ## `/api/logout`
-> Login from the server an delete current session
+> Logout from the server an delete current session
 
 RETURNS:
 
