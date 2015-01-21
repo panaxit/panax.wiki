@@ -63,10 +63,11 @@ Adjust configuration accordingly
 
 # 5. Run PanaxUI API server
 
-     set DEBUG=panaxui-api-node && node bin/www
-or
+     set DEBUG=panaxui-api-node && node ./bin/www
 
-    set DEBUG=panaxui-api-node && nodemon bin/www
+or use **nodemon**:
+
+    set DEBUG=panaxui-api-node && nodemon -i cache ./bin/www
 
 ## Verify API description
 
