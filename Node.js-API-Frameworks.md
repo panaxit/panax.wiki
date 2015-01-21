@@ -3,6 +3,9 @@ Tools for making a REST API with Node.js
 ## Comparison
 - http://blog.newrelic.com/2014/08/15/node-js-frameworks-hapi-js-restify-geddy/
 
+## Videos
+- https://www.youtube.com/watch?v=L5KwFQOXrY4
+
 ## Express
 > Fast, unopinionated, minimalist web framework for Node.js
 
