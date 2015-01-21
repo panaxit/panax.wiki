@@ -5,7 +5,9 @@
 ## Node.js
 > **Server-side JavaScript**
 
-> Node.js® is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.
+> Node.js® is a platform built on Chrome's V8 JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.
+
+> _**Node is a portable, high-performance Async I/O runtime for V8 Javascript**_
 
 Node.js website: [nodejs.org](http://nodejs.org/)
 
