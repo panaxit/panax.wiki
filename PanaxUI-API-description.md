@@ -39,29 +39,47 @@ RETURNS:
 
 # CRUD
 
-## `/api/read`
+## `/api/build`
 
-> Read Entity data
-> If not present create output file in filesystem
+> Build Entity GUI
 
 PARAMETERS:
 
-- `catalogName`
+- \* `catalogName`
+- `output`
+- `rebuild`
+- `getData`
+- `getStructure`
 - `controlType`
 - `mode`
-- `lang`
-- `id`
-- `identityKey`
-- `filters`
-- `sorters`
+- ...
+
+## `/api/read`
+
+> Read Entity DATA
+
+PARAMETERS:
+
+- \* `catalogName`
+- `output`
 - `rebuild`
-- `...`
+- `getData`
+- `getStructure`
+- `controlType`
+- `mode`
+- ...
 
 ## `/api/create`
 
+WIP
+
 ## `/api/update`
 
+WIP
+
 ## `/api/delete`
+
+WIP
 
 # Errors
 
