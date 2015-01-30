@@ -1,6 +1,6 @@
 # Session
 
-## `/api/login`
+## `/api/session/login`
 > Login to the server an create a session
 
 PARAMETERS:
@@ -18,7 +18,7 @@ RETURNS:
     }
 
 
-## `/api/logout`
+## `/api/session/logout`
 > Logout from the server an delete current session
 
 RETURNS:
@@ -27,7 +27,7 @@ RETURNS:
         "success": true
     }
 
-## `/api/sitemap`
+## `/api/session/sitemap`
 > Get sitemap for logged user
 
 RETURNS:
@@ -37,7 +37,7 @@ RETURNS:
         "data": [ <SITEMAP> ]
     }
 
-# CRUD
+# Build
 
 ## `/api/build`
 
@@ -53,6 +53,8 @@ PARAMETERS:
 - `controlType`
 - `mode`
 - ...
+
+# CRUD
 
 ## `/api/read`
 
