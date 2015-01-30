@@ -69,7 +69,7 @@ or use **nodemon**:
 
     DEBUG=express:* nodemon -i cache ./bin/www
 
-## Verify API description
+## Verify API
 
 Open in your browser: <http://localhost:3000/api>
 
@@ -89,4 +89,6 @@ To be installed globally
 ## Run tests
     jasmine-node spec
 
-# 7. WIP......
+# 7. Try a GUI
+
+Open in your browser: <http://localhost:3000/gui/GUI_NAME>
