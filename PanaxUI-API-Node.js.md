@@ -89,6 +89,8 @@ To be installed globally
 ## Run tests
     jasmine-node spec
 
-# 7. Try a GUI
+# 7. Try a GUI webserver
+
+WIP: Move to another wiki page
 
 Open in your browser: <http://localhost:3000/gui/\<GUI_NAME\>>
