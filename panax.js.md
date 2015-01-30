@@ -1,6 +1,6 @@
 # `panax.js` main config file
 
-	 /**
+	/**
 	 * PanaxDB
 	 */
 	exports.db = {
