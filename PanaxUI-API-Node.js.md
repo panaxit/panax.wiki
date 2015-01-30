@@ -91,4 +91,4 @@ To be installed globally
 
 # 7. Try a GUI
 
-Open in your browser: <http://localhost:3000/gui/GUI_NAME>
+Open in your browser: <http://localhost:3000/gui/\<GUI_NAME\>>
