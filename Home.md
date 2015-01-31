@@ -31,9 +31,10 @@
 3. **Development**
     - Git Repositories
     - PanaxDB
-    - [[PanaxUI API - Node.js|PanaxUI-API-Node.js]]
+    - [[1. PanaxUI API - Node.js|PanaxUI-API-Node.js]]
         - [[API description|PanaxUI-API-description]]
-    - PanaxUI GUI - ExtJS5
+    - [[2. PanaxUI GUI - ExtJS|PanaxUI-GUI-ExtJS]]
+    - [[3. PanaxUI API - Testing|PanaxUI-API-Testing]]
     - Setup Environments
     - Building & Deployment
         - Continuous Integration
