@@ -1,4 +1,4 @@
-# Install global modules
+# 1. Install global modules
 
 ## **jasmine-node** (Unit Testing)
     npm install -g jasmine-node
@@ -7,7 +7,7 @@
     npm install -g frisby
 > \* Note: due to a bug frisby might have to be installed locally (issue link)
 
-# Run tests
+# 2. Run specs
 
 Run all:
 
