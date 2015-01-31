@@ -41,24 +41,46 @@ _**Recommended**_: Run `npm install` to install dependencies listed in package.j
 
 ### PENDING MODULES...
 
-# 4. Configure
+# 4. Configure `panax.js`
 
 Adjust configuration accordingly
 
-### panaxdb.js
-	exports.config = {
-		server: 'localhost',
-		database: 'demoapp',
-		user: 'sysadmin',
-		password: '1234'
+	/**
+	 * PanaxDB
+	 */
+	exports.db = {
+
+		config: {
+			server: '<HOSTNAME>',
+			database: '<DB_NAME>',
+			user: '<USERNAME>',
+			password: '<PASSWORD>'
+		}
+
 	};
 
-### panaxui.js
-	exports.config = {
-		host: 'localhost',
-		port: 3000,
-		username: 'webmaster',
-		password: '1234'
+	/**
+	 * PanaxUI
+	 */
+	exports.ui = {
+
+		config: {
+			hostname: '<HOSTNAME>',
+			port: <PORT_NO>,
+			username: '<USERNAME>',
+			password: '<PASSWORD>'
+		},
+
+		enabled_guis: [ 
+			'extjs'
+		],
+
+		guis: {
+			// Ext JS 5
+			extjs: {
+				root: __dirname + '/../panaxui-gui-extjs5'
+			}
+		}
 	};
 
 # 5. Run PanaxUI API server
