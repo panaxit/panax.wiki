@@ -1,13 +1,3 @@
-# Contents
-
-1. [Clone Git](# 1. Clone Git)
-2. [Install Node.js](# 2. Install Node.js)
-3. [Install Modules](# 3. Install Modules)
-4. [Configure `panax.js`](# 4. Configure `panax.js`)
-5. [Run PanaxUI API server](# 5. Run PanaxUI API server)
-6. [Test](# 6. Test)
-7. [Try a GUI webserver](# 7. Try a GUI webserver)
-
 # 1. Clone Git
 
 **panaxui-api-node.git**
