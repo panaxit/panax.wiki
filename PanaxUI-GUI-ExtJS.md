@@ -2,7 +2,7 @@
 
     git clone https://.../panaxui-extjs.git
 
-# 4. Configure PanaxUI `panax.js` 
+# 2. Configure PanaxUI `panax.js` 
 
 (in panax-api-node)
 
@@ -22,7 +22,11 @@
 		guis: {
 			// Ext JS 5
 			extjs: {
-				root: __dirname + '/../panaxui-gui-extjs5'
+				root: __dirname + '/../panaxui-gui-extjs'
 			}
 		}
 	};
+
+# 3. Try ExtJS GUI webserver
+
+Open in your browser: <http://localhost:3000/gui/extjs>
