@@ -61,6 +61,8 @@ or use **nodemon**:
 
     DEBUG=express:* nodemon -i cache ./bin/www
 
+or use **forever**: WIP
+
 ## Verify API
 
 Open in your browser: <http://localhost:3000/api>
