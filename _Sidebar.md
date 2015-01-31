@@ -21,6 +21,11 @@
 - [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
 
 ### Development
-- [[PanaxUI API - Node.js|PanaxUI-API-Node.js]]
+- Setup
+    - 1. PanaxDB
+    - [[2. PanaxUI API|PanaxUI-API-Node.js]]
+    - [[3. PanaxUI GUI|PanaxUI-GUI-ExtJS]]
+    - [[4. Unit-tests: PanaxUI API|PanaxUI-API-Testing]]
+    - 5. Unit-tests: PanaxUI GUI
+- Documentation
     - [[API description|PanaxUI-API-description]]
-- PanaxUI GUI - ExtJS5
