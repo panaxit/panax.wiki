@@ -22,10 +22,11 @@
 
 ### Development
 - Setup
-    - 1. PanaxDB
-    - [[2. PanaxUI API|PanaxUI-API-Node.js]]
-    - [[3. PanaxUI GUI|PanaxUI-GUI-ExtJS]]
-    - [[4. Unit-tests: PanaxUI API|PanaxUI-API-Testing]]
-    - 5. Unit-tests: PanaxUI GUI
+    - PanaxDB
+    - [[PanaxUI API|PanaxUI-API-Node.js]]
+    - [[PanaxUI GUI|PanaxUI-GUI-ExtJS]]
+- Unit-tests
+    - [[PanaxUI API|PanaxUI-API-Testing]]
+    - PanaxUI GUI
 - Documentation
     - [[API description|PanaxUI-API-description]]
