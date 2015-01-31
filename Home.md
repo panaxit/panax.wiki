@@ -32,7 +32,6 @@
     - Git Repositories
     - PanaxDB
     - [[PanaxUI API - Node.js|PanaxUI-API-Node.js]]
-        - [[panax.js (config)|panax.js]]
         - [[API description|PanaxUI-API-description]]
     - PanaxUI GUI - ExtJS5
     - Setup Environments
