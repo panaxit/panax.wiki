@@ -29,12 +29,14 @@
         - [[io.js|io.js]]
     - [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
 3. **Development**
-    - Git Repositories
-    - PanaxDB
-    - [[1. PanaxUI API - Node.js|PanaxUI-API-Node.js]]
+    - Setup
+        - 1. PanaxDB
+        - [[2. PanaxUI API|PanaxUI-API-Node.js]]
+        - [[3. PanaxUI GUI|PanaxUI-GUI-ExtJS]]
+        - [[4. Unit-tests: PanaxUI API|PanaxUI-API-Testing]]
+        - 5. Unit-tests: PanaxUI GUI
+    - Documentation
         - [[API description|PanaxUI-API-description]]
-    - [[2. PanaxUI GUI - ExtJS|PanaxUI-GUI-ExtJS]]
-    - [[3. PanaxUI API - Testing|PanaxUI-API-Testing]]
-    - Setup Environments
     - Building & Deployment
         - Continuous Integration
+        - Docker Setup
