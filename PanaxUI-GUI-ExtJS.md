@@ -2,9 +2,7 @@
 
     git clone https://.../panaxui-extjs.git
 
-# 2. Configure PanaxUI `panax.js` 
-
-(in panax-api-node)
+# 2. Configure `panaxui-api-node/panax.js` 
 
 	/**
 	 * PanaxUI
