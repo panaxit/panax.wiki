@@ -1,4 +1,4 @@
-### _Simplicity is the ultimate sophistication_. — Leonardo da Vinci
+#### _Simplicity is the ultimate sophistication_. — Leonardo da Vinci
 
 [Technical Debt](http://c2.com/cgi/wiki?TechnicalDebt)
 > _TechnicalDebt_ is a measure of how untidy or out-of-date the development work area for a product is. --DaveSmith
