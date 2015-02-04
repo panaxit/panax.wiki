@@ -33,6 +33,8 @@ Node.js website: [nodejs.org](http://nodejs.org/)
 - http://callbackhell.com/
 - https://blog.domenic.me/youre-missing-the-point-of-promises/
 
+#### Writing reusable, modular code
+
 ## Node Package Manager (NPM)
 > **npm** is a package manager for JavaScript, and is default for Node.js.
 
