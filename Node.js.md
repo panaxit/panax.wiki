@@ -39,3 +39,5 @@ Node.js website: [nodejs.org](http://nodejs.org/)
 NPM Website: [npmjs.com](https://www.npmjs.com)
 
 ## Writing reusable, modular code
+- http://strongloop.com/strongblog/modular-node-js-express/
+- http://blog.mixu.net/2011/02/02/essential-node-js-patterns-and-snippets/
