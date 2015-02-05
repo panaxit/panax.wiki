@@ -4,25 +4,27 @@
 
 # 2. Configure
 
-#### `panaxui-api-node/panax.js` 
+#### `panaxui-api-node/config/panax.js` 
 
 	/**
 	 * PanaxUI
 	 */
 	exports.ui = {
-		config: {
-			hostname: '<HOSTNAME>',
-			port: <PORT_NO>,
-			username: '<USERNAME>',
-			password: '<PASSWORD>'
-		},
+
+		hostname: '<HOSTNAME>',
+		port: <PORT>,
+		username: '<USERNAME>',
+		password: '<PASSWORD>',
+
 		enabled_guis: [ 
 			'extjs'
 		],
+
 		guis: {
 			// Ext JS 5
 			extjs: {
-				root: __dirname + '/../panaxui-gui-extjs'
+				root: path.join(__dirname, '..', '..', 'panaxui-extjs'),
+				cache: path.join(__dirname, '..', '..', 'panaxui-extjs', 'cache', 'app')
 			}
 		}
 	};
