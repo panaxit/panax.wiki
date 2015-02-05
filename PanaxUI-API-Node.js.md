@@ -1,5 +1,7 @@
 # 1. Clone Git
 
+    git clone https://.../PanaxJS.git
+
     git clone https://.../panaxui-api-node.git
 
 # 2. Install Node.js
@@ -39,18 +41,16 @@ libxslt depends on libxmljs, a library with native LibXML bindings, which in tur
 >     - Unix: GCC
 >     - Windows: [Visual Studio C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
 
-# 4. Configure PanaxDB `panax.js`
+# 4. Configure `config/panax.js`
 
 	/**
 	 * PanaxDB
 	 */
 	exports.db = {
-		config: {
-			server: '<HOSTNAME>',
-			database: '<DB_NAME>',
-			user: '<USERNAME>',
-			password: '<PASSWORD>'
-		}
+		server: '<HOSTNAME>',
+		database: '<DB_NAME>',
+		user: '<USERNAME>',
+		password: '<PASSWORD>'
 	};
 
 # 5. Run PanaxUI API server
