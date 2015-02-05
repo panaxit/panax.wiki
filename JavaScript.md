@@ -19,4 +19,5 @@ Functional Programming
 > [scott.sauyet.com/Javascript/Talk/2014/01/FuncProgTalk](http://scott.sauyet.com/Javascript/Talk/2014/01/FuncProgTalk/)
 
 Further Reading:
+- http://en.wikipedia.org/wiki/JavaScript
 - http://yehudakatz.com/2011/08/12/understanding-prototypes-in-javascript/
