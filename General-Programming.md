@@ -12,8 +12,11 @@
 [What most young programmers need to learn](http://joostdevblog.blogspot.mx/2015/01/what-most-young-programmers-need-to.html)
 > _Self discipline_. The discipline to always write the clearest code you can, the discipline to refactor code if it becomes muddy through changes later in development, the discipline to remove unused code and add comments.
 
+[Give it five minutes](https://signalvnoise.com/posts/3124-give-it-five-minutes)
+> Learning to think first rather than react quick is a life long pursuit. It’s tough.
+
 [Why Learning to Code is So Damn Hard](http://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)
 > ... was convinced that the seemingly normal programmers I ran into were actually sociopaths who had experienced, then repressed, the trauma of learning to code.
 
-[Give it five minutes](https://signalvnoise.com/posts/3124-give-it-five-minutes)
-> Learning to think first rather than react quick is a life long pursuit. It’s tough.
+[Programmer Momentum](https://medium.com/on-coding/programmer-momentum-434191e30685)
+> Why a 15 minute side track actually costs an hour
