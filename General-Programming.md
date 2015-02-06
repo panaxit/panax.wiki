@@ -20,3 +20,6 @@
 
 [Programmer Momentum](https://medium.com/on-coding/programmer-momentum-434191e30685)
 > Why a 15 minute side track actually costs an hour
+
+[The 7 Rules for Writing Software That Won’t Die When You Do](https://medium.com/@karan/the-7-rules-for-writing-software-that-wont-die-when-you-do-38ef0a925650)
+> Your software is your legacy. It’s up to you to decide how long that legacy lives for.
