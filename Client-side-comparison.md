@@ -50,3 +50,8 @@ http://www.appcelerator.com/titanium/
 
 https://scotch.io/tutorials/getting-to-know-flux-the-react-js-architecture
 https://scotch.io/tutorials/creating-a-simple-shopping-cart-with-react-js-and-flux
+
+## Ember.js
+
+http://emberjs.com/
+http://tomdale.net/2015/02/youre-missing-the-point-of-server-side-rendered-javascript-apps/
