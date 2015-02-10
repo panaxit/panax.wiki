@@ -32,3 +32,21 @@ https://scotch.io/tutorials/manage-front-end-resources-with-bower
 - http://addepar.github.io/ember-table/#/ember-table/overview
 - http://myslik.github.io/ember-grid/
 - https://github.com/leandrocp/ember-grid-nx
+
+# Other resources
+
+## React
+
+https://www.youtube.com/watch?v=KVZ-P-ZI6W4
+http://facebook.github.io/react/
+https://github.com/facebook/react
+https://scotch.io/tutorials/learning-react-getting-started-and-concepts
+http://techblog.netflix.com/2015/01/netflix-likes-react.html
+http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome
+
+https://news.ycombinator.com/item?id=8961937
+https://news.ycombinator.com/item?id=8962528
+http://www.appcelerator.com/titanium/
+
+https://scotch.io/tutorials/getting-to-know-flux-the-react-js-architecture
+https://scotch.io/tutorials/creating-a-simple-shopping-cart-with-react-js-and-flux
