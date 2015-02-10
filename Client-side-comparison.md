@@ -12,7 +12,7 @@ https://scotch.io/tutorials/manage-front-end-resources-with-bower
 
 ## Components Comparison
 
-#### Angular:
+#### AngularJS:
 
 - http://ngmodules.org/
 - http://angular-ui.github.io/
@@ -35,7 +35,7 @@ https://scotch.io/tutorials/manage-front-end-resources-with-bower
 
 # Other resources
 
-## Angular
+## AngularJS (framework)
 
 #### Learn
 https://angularjs.org/
@@ -79,7 +79,7 @@ http://mean.io/#!/
 http://meanjs.org/
 https://scotch.io/tutorials/setting-up-a-mean-stack-single-page-application
 
-## React
+## React (library)
 
 https://www.youtube.com/watch?v=KVZ-P-ZI6W4
 http://facebook.github.io/react/
@@ -95,7 +95,7 @@ http://www.appcelerator.com/titanium/
 https://scotch.io/tutorials/getting-to-know-flux-the-react-js-architecture
 https://scotch.io/tutorials/creating-a-simple-shopping-cart-with-react-js-and-flux
 
-## Ember.js
+## Ember.js (framework)
 
 http://emberjs.com/
 http://tomdale.net/2015/02/youre-missing-the-point-of-server-side-rendered-javascript-apps/
