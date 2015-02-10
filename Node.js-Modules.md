@@ -6,8 +6,9 @@ Comprehensive list of useful modules for node.js
 > Node version manager: Switch between multiple node versions
 - https://github.com/creationix/nvm
 
-## nvm-windows
-> Windows version of nvm
+## nvmw & nvm-windows
+> Windows alternatives
+- https://github.com/hakobera/nvmw
 - https://github.com/coreybutler/nvm-windows
 
 ## nodemon
