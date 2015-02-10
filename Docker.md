@@ -2,7 +2,7 @@
 
 # Getting Started
 
-## AngularJS
+## Docker
 > Build, Ship and Run Any App, Anywhere
 
 ## Learning
