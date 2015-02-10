@@ -1,6 +1,11 @@
-# AngularJS
+[<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/AngularJS-large.png" height="128">](https://angularjs.org/)
 
-## Learn
+# Getting Started
+
+## AngularJS
+> HTML enhanced for web apps!
+
+## Learning
 - https://angularjs.org/
 - https://docs.angularjs.org/tutorial
 - https://docs.angularjs.org/guide
