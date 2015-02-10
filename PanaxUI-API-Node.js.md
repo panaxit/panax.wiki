@@ -19,11 +19,11 @@ Install Node.js in the server (in case you haven't):
 ### **Direct download:**
 >  [nodejs.org/download](http://nodejs.org/download/)
 
-### Docker
-> https://www.docker.com/
+### Docker Container
+> Pending
 
-### Vagrant
-> https://www.vagrantup.com/
+### Vagrant VM
+> Pending
 
 # 3. Install Modules
 
