@@ -33,9 +33,10 @@
 - http://bower.io/search/?q=angular-ui
 
 #### Grids
-- http://angular-ui.github.io/ng-grid/
 - http://ui-grid.info/
-- http://bower.io/search/?q=ng-grid
+- http://angular-ui.github.io/ng-grid/
+- https://github.com/angular-ui/bower-ui-grid
+- http://bower.io/search/?q=angular-ui-grid
 
 #### Nav Trees
 - https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
