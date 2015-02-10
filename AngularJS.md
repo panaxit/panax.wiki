@@ -23,6 +23,7 @@
 
 ## UI
 - http://angular-ui.github.io
+- http://vitalflux.com/angular-ui-bootstrap-hello-world-code-example/
 
 #### Bootstrap
 - https://docs.angularjs.org/guide/bootstrap
