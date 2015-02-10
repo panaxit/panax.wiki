@@ -18,7 +18,9 @@
         - [[APIs|Node.js-API-Frameworks]]
         - [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
     - [[io.js|io.js]]
-- [Sencha ExtJS](/panaxit/panax/wiki/Sencha-ExtJS)
+- [[Client-side comparison|Client-side-comparison]]
+    - [[ExtJS|Sencha-ExtJS]]
+    - [[AngularJS|AngularJS]]
 
 ### Development
 - Setup
