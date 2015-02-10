@@ -28,7 +28,7 @@
 - https://docs.angularjs.org/guide/bootstrap
 - https://scotch.io/tutorials/how-to-correctly-use-bootstrapjs-and-angularjs-together
 - http://angular-ui.github.io/bootstrap/
-- http://bower.io/search/?q=angular%20bootstrap
+- http://bower.io/search/?q=angular-ui
 
 #### Grids
 - http://angular-ui.github.io/ng-grid/
