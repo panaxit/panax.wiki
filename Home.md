@@ -39,6 +39,8 @@
         - PanaxDB
         - [[PanaxUI API|PanaxUI-API-Node.js]]
         - [[PanaxUI GUI - ExtJS|PanaxUI-GUI-ExtJS]]
+        - PanaxUI GUI - AngularJS
+            - 1. Install bower (recomm)
     - Unit-tests
         - [[PanaxUI API|PanaxUI-API-Testing]]
         - PanaxUI GUI
