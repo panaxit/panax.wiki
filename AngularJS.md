@@ -1,0 +1,40 @@
+# AngularJS
+
+## Learn
+- https://angularjs.org/
+- https://docs.angularjs.org/tutorial
+- https://docs.angularjs.org/guide
+- https://docs.angularjs.org/api
+- https://www.codeschool.com/courses/shaping-up-with-angular-js
+- https://egghead.io/
+
+#### More learning
+- https://www.youtube.com/watch?v=i9MHigUZKEM&feature=youtu.be
+- https://scotch.io/tutorials/single-page-apps-with-angularjs-routing-and-templating
+- http://info.localytics.com/engineering-blog/angularjs-at-localytics
+- http://joelhooks.com/blog/2013/05/22/lessons-learned-kicking-off-an-angularjs-project/
+- http://www.jokecamp.com/blog/what-has-angularjs-ever-done-for-us/
+- https://thinkster.io/
+
+## UI
+- http://angular-ui.github.io
+
+#### Bootstrap
+- https://docs.angularjs.org/guide/bootstrap
+- https://scotch.io/tutorials/how-to-correctly-use-bootstrapjs-and-angularjs-together
+- http://angular-ui.github.io/bootstrap/
+- http://bower.io/search/?q=angular%20bootstrap
+
+#### Grids
+- http://angular-ui.github.io/ng-grid/
+- http://ui-grid.info/
+- http://bower.io/search/?q=ng-grid
+
+#### Nav Trees
+- https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
+- http://bower.io/search/?q=nav-tree
+
+## MEAN Stack
+- http://mean.io/#!/
+- http://meanjs.org/
+- https://scotch.io/tutorials/setting-up-a-mean-stack-single-page-application
