@@ -12,15 +12,18 @@ Install Node.js in the server (in case you haven't):
 > - (30.01.2015)
 >     - Windows 7: **v0.10.36** (**32bit**)
 
-### **Recommended:** Use NVM
+### **NVM:**
 > - Unix: [nvm](https://github.com/creationix/nvm)
-> - Windows: [nvm-windows](https://github.com/coreybutler/nvm-windows)
+> - Windows: [nvmw](https://github.com/hakobera/nvmw) / [nvm-windows](https://github.com/coreybutler/nvm-windows)
 
-    nvm install latest 32
-    nvm use 0.10.36 32
-
-### **Or:** Direct download
+### **Direct download:**
 >  [nodejs.org/download](http://nodejs.org/download/)
+
+### Docker
+> https://www.docker.com/
+
+### Vagrant
+> https://www.vagrantup.com/
 
 # 3. Install Modules
 
