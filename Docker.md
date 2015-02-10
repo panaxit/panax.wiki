@@ -23,3 +23,11 @@ https://www.youtube.com/watch?v=Av2Umb6nELU
 https://registry.hub.docker.com/_/node/
 
 https://docs.docker.com/installation/windows/
+
+Linux
+
+http://www.infoworld.com/article/2847665/linux/four-ways-docker-is-remaking-linux.html
+
+https://coreos.com/
+http://www.projectatomic.io/
+https://docs.docker.com/installation/ubuntulinux/
