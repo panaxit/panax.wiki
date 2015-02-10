@@ -55,3 +55,11 @@ https://scotch.io/tutorials/creating-a-simple-shopping-cart-with-react-js-and-fl
 
 http://emberjs.com/
 http://tomdale.net/2015/02/youre-missing-the-point-of-server-side-rendered-javascript-apps/
+
+## Others
+- Backbone (lib): http://backbonejs.org/
+- Knockout (MVVM): http://knockoutjs.com/
+- Meteor: https://www.meteor.com/
+- Spine: http://spinejs.com/
+- SproutCore: http://sproutcore.com/
+- Sammy: http://sammyjs.org/
