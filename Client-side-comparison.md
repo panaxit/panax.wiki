@@ -25,6 +25,11 @@ https://scotch.io/tutorials/manage-front-end-resources-with-bower
 
 - http://dynamictyped.github.io/Griddle/
 - http://www.josebalius.com/why-i-stopped-using-ng-grid-and-rolled-my-own-- with-reactjs/
+- http://dariocravero.github.io/react-live/
+
+###### React Native
+
+- http://jlongster.com/First-Impressions-using-React-Native
 
 #### Ember.js
 
