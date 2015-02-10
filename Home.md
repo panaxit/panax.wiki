@@ -48,7 +48,7 @@
         - Continuous Integration
         - Docker Setup
 4. **Deployment**
-    - Shipping
+    - Environments
         - [[Docker (containers)|Docker]]
         - [[Vagrant (vm's)|Vagrant]]
     - Continuos Integration
