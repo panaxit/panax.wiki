@@ -10,6 +10,7 @@
           - ASP
        - GUI `[gui client]`
           - HTML5
+          - AngularJS
           - ExtJS4
           - ExtJS5
           - WPF
