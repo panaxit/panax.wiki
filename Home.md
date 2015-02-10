@@ -30,8 +30,7 @@
                 - [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
             - [[io.js|io.js]]
         - Ruby on Rails
-    - Client-side
-        - Comparison
+    - [[Client-side comparison|Client-side-comparison]]
         - [[ExtJS|Sencha-ExtJS]]
         - [[AngularJS|AngularJS]]
 3. **Development**
