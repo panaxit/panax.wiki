@@ -26,7 +26,7 @@
 - Setup
     - PanaxDB
     - [[PanaxUI API|PanaxUI-API-Node.js]]
-    - [[PanaxUI GUI|PanaxUI-GUI-ExtJS]]
+    - [[PanaxUI GUI - ExtJS|PanaxUI-GUI-ExtJS]]
 - Unit-tests
     - [[PanaxUI API|PanaxUI-API-Testing]]
     - PanaxUI GUI
