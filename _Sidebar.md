@@ -32,3 +32,12 @@
     - PanaxUI GUI
 - Documentation
     - [[API description|PanaxUI-API-description]]
+
+### Deployment
+- Environments
+    - [[Docker (containers)|Docker]]
+    - [[Vagrant (vm's)|Vagrant]]
+- Continuos Integration
+    - [[Jenkins CI|Jenkins-CI]]
+    - [[Travis CI|Travis-CI]]
+    - [[Hudson CI|Hudson-CI]]
