@@ -43,4 +43,4 @@
     - [[Hudson CI|Hudson-CI]]
 - Running
     - [[Human Talent|Human-Talent]]
-    - [[Kitchensink|Kitchen-Sink]]
+    - [[Kitchen Sink|Kitchen-Sink]]
