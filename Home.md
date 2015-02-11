@@ -33,6 +33,7 @@
         - Ruby on Rails
     - [[Client-side comparison|Client-side-comparison]]
         - [[ExtJS|Sencha-ExtJS]]
+        - [[Bootstrap|Bootstrap]]
         - [[AngularJS|AngularJS]]
 3. **Development**
     - Setup
