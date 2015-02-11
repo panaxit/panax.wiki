@@ -1,4 +1,4 @@
-Kitchen Sink is a developer companion application, showcasing the use of nearly every aspect available for cosnuming in Panax:
+Kitchen Sink is a developer companion application, showcasing the use of nearly every aspect available in Panax readi for consumption:
 
 - API calls
 - Control Types
