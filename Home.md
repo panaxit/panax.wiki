@@ -55,4 +55,4 @@
         - [[Travis CI|Travis-CI]]
         - [[Hudson CI|Hudson-CI]]
     - Running
-        - Kitchensink
+        - [[Kitchensink|Kitchensink]]
