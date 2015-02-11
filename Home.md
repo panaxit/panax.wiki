@@ -16,6 +16,7 @@
           - WPF
 2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
+    - [[Git|Git]]
     - [[XML|XML]]
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
         - [[JSON|JSON]]
