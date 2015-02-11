@@ -46,14 +46,13 @@
         - PanaxUI GUI
     - Documentation
         - [[API description|PanaxUI-API-description]]
-    - Building & Deployment
-        - Continuous Integration
-        - Docker Setup
 4. **Deployment**
-    - Environments
+    - Environments & Shipping
         - [[Docker (containers)|Docker]]
         - [[Vagrant (vm's)|Vagrant]]
     - Continuos Integration
         - [[Jenkins CI|Jenkins-CI]]
         - [[Travis CI|Travis-CI]]
         - [[Hudson CI|Hudson-CI]]
+    - Running
+        - Kitchensink
