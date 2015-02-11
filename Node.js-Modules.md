@@ -19,6 +19,8 @@ Comprehensive list of useful modules for node.js
 > Interactive debugger (Chrome-dev-tools-like) for Node
 - <https://github.com/node-inspector/node-inspector>
 
+## forever (PENDING)
+
 # Testing
 
 ## jasmine-node
