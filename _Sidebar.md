@@ -17,6 +17,7 @@
         - [MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
         - [XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
         - [[APIs|Node.js-API-Frameworks]]
+        - [[node-pate|node-pate]]
         - [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
     - [[io.js|io.js]]
 - [[Client-side comparison|Client-side-comparison]]
