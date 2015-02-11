@@ -29,10 +29,11 @@ Comprehensive list of useful modules for node.js
 > Frisby is a REST API testing framework built on node.js and Jasmine that makes testing API endpoints easy, fast, and fun.
 - http://frisbyjs.com
 
-# Building, deployment (PENDING)
+# Tooling (PENDING)
 - Gulp
 - Grunt
 - Bower
+- Yeoman
 
 # Others
 - [Microsoft SQL Server](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
