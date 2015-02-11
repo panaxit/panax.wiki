@@ -30,10 +30,10 @@ Comprehensive list of useful modules for node.js
 - http://frisbyjs.com
 
 # Tooling (PENDING)
-- Gulp
-- Grunt
-- Bower
-- Yeoman
+- [Yeoman](http://yeoman.io/)
+- [Bower](http://bower.io/)
+- [Grunt](http://gruntjs.com/)
+- [Gulp](http://gulpjs.com/)
 
 # Others
 - [Microsoft SQL Server](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
