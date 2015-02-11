@@ -20,6 +20,7 @@
     - [[io.js|io.js]]
 - [[Client-side comparison|Client-side-comparison]]
     - [[ExtJS|Sencha-ExtJS]]
+    - [[Bootstrap|Bootstrap]]
     - [[AngularJS|AngularJS]]
 
 ### Development
