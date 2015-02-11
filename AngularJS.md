@@ -21,6 +21,15 @@
 - http://www.jokecamp.com/blog/what-has-angularjs-ever-done-for-us/
 - https://thinkster.io/
 
+## Tooling
+- http://yeoman.io/
+- http://bower.io/
+- http://gruntjs.com/
+- http://gulpjs.com/
+
+##Testing
+- http://andyshora.com/unit-testing-best-practices-angularjs.html
+
 ## UI
 - http://angular-ui.github.io
 - http://mobileangularui.com/
