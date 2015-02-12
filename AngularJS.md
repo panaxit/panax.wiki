@@ -54,6 +54,9 @@
 - https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
 - http://bower.io/search/?q=nav-tree
 
+#### Routing
+- https://github.com/angular-ui/ui-router
+
 ## MEAN Stack
 - http://mean.io/#!/
 - http://meanjs.org/
