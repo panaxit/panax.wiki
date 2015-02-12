@@ -47,6 +47,9 @@
 - https://github.com/angular-ui/bower-ui-grid
 - http://bower.io/search/?q=angular-ui-grid
 
+#### Gantt
+- http://angular-gantt.github.io/angular-gantt/index.html
+
 #### Nav Trees
 - https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
 - http://bower.io/search/?q=nav-tree
