@@ -55,6 +55,7 @@
 - http://bower.io/search/?q=nav-tree
 
 #### Routing
+- https://docs.angularjs.org/api/ngRoute
 - https://github.com/angular-ui/ui-router
 
 ## MEAN Stack
