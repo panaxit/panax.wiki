@@ -57,6 +57,7 @@
 #### Routing
 - https://docs.angularjs.org/api/ngRoute
 - https://github.com/angular-ui/ui-router
+- http://www.ng-newsletter.com/posts/angular-ui-router.html
 
 ## MEAN Stack
 - http://mean.io/#!/
