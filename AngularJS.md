@@ -29,6 +29,7 @@
 - http://gulpjs.com/
 
 ##Testing
+- https://egghead.io/lessons/angularjs-testing-overview
 - http://andyshora.com/unit-testing-best-practices-angularjs.html
 
 ## UI
