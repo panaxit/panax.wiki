@@ -11,7 +11,7 @@
 - https://docs.angularjs.org/guide
 - https://docs.angularjs.org/api
 - https://www.codeschool.com/courses/shaping-up-with-angular-js
-- https://egghead.io/
+- https://egghead.io/articles/new-to-angularjs-start-learning-here
 
 #### More learning
 - https://www.youtube.com/watch?v=i9MHigUZKEM&feature=youtu.be
