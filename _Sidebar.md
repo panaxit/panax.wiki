@@ -44,6 +44,6 @@
     - [[Jenkins CI|Jenkins-CI]]
     - [[Travis CI|Travis-CI]]
     - [[Hudson CI|Hudson-CI]]
-- Running
-    - [[Human Talent|Human-Talent]]
+- Running Demos
     - [[Kitchen Sink|Kitchen-Sink]]
+    - [[Human Talent|Human-Talent]]
