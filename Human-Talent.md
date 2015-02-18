@@ -1,3 +1,3 @@
-Human Talent is a simple application suitable for demostration, showcasing a simple human resources application.
+Human Talent is a simple application suitable for demostration, showcasing a simple yet-complete HRM (human resources management) application.
 
 ### WIP
