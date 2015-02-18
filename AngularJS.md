@@ -32,6 +32,7 @@
 ##Testing
 - https://egghead.io/lessons/angularjs-testing-overview
 - http://andyshora.com/unit-testing-best-practices-angularjs.html
+- http://yeoman.io/codelab/write-unit-tests.html
 
 ## UI
 - http://angular-ui.github.io
