@@ -40,7 +40,7 @@
 3. **Development**
     - Setup
         - PanaxDB
-        - [[PanaxUI API|PanaxUI-API-Node.js]]
+        - [[PanaxUI API - Node.js|PanaxUI-API-Node.js]]
         - [[PanaxUI GUI - ExtJS|PanaxUI-GUI-ExtJS]]
         - PanaxUI GUI - AngularJS
             - 1. Install bower (recomm)
