@@ -45,8 +45,8 @@
         - PanaxUI GUI - AngularJS
             - 1. Install bower (recomm)
     - Unit-tests
-        - [[PanaxUI API|PanaxUI-API-Testing]]
-        - PanaxUI GUI
+        - [[API testing|PanaxUI-API-Testing]]
+        - GUI testing
     - Documentation
         - [[API description|PanaxUI-API-description]]
 4. **Deployment**
