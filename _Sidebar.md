@@ -31,8 +31,8 @@
     - [[PanaxUI API - Node.js|PanaxUI-API-Node.js]]
     - [[PanaxUI GUI - ExtJS|PanaxUI-GUI-ExtJS]]
 - Unit-tests
-    - [[PanaxUI API|PanaxUI-API-Testing]]
-    - PanaxUI GUI
+    - [[API testing|PanaxUI-API-Testing]]
+    - GUI testing
 - Documentation
     - [[API description|PanaxUI-API-description]]
 
