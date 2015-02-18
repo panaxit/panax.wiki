@@ -1,6 +1,6 @@
 # 1. Clone Git
 
-    git clone https://.../panaxui-api-node.git
+    git clone https://.../panaxui-nodejs.git
 
 # 2. Install Node.js
 
