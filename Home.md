@@ -58,5 +58,5 @@
         - [[Travis CI|Travis-CI]]
         - [[Hudson CI|Hudson-CI]]
     - Running
-        - [[Human Talent|Human-Talent]]
         - [[Kitchen Sink|Kitchen-Sink]]
+        - [[Human Talent|Human-Talent]]
