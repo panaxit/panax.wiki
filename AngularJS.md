@@ -5,11 +5,12 @@
 ## AngularJS
 > HTML enhanced for web apps!
 
-## Learning
 - https://angularjs.org/
 - https://docs.angularjs.org/tutorial
 - https://docs.angularjs.org/guide
 - https://docs.angularjs.org/api
+
+## Learning
 - https://www.codeschool.com/courses/shaping-up-with-angular-js
 - https://egghead.io/articles/new-to-angularjs-start-learning-here
 - https://egghead.io/technologies/angularjs?order=ASC
@@ -43,6 +44,19 @@
 - http://angular-ui.github.io/bootstrap/
 - http://bower.io/search/?q=angular-bootstrap
 
+#### Routing
+- https://docs.angularjs.org/api/ngRoute
+- https://github.com/angular-ui/ui-router
+- http://www.ng-newsletter.com/posts/angular-ui-router.html
+
+#### Nav Trees
+- https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
+- http://bower.io/search/?q=nav-tree
+
+#### Breadcrumb
+- http://ncuillery.github.io/angular-breadcrumb
+- https://github.com/ncuillery/angular-breadcrumb/wiki
+
 #### Grids
 - http://ui-grid.info/
 - http://angular-ui.github.io/ng-grid/
@@ -51,15 +65,6 @@
 
 #### Gantt
 - http://angular-gantt.github.io/angular-gantt/index.html
-
-#### Nav Trees
-- https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
-- http://bower.io/search/?q=nav-tree
-
-#### Routing
-- https://docs.angularjs.org/api/ngRoute
-- https://github.com/angular-ui/ui-router
-- http://www.ng-newsletter.com/posts/angular-ui-router.html
 
 ## MEAN Stack
 - http://mean.io/#!/
