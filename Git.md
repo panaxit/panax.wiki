@@ -1,0 +1,16 @@
+[<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/git_logo.png" height="128">](http://git-scm.com/)
+
+# Getting Started
+
+## Git
+> Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+
+> Git is easy to learn and has a tiny footprint with lightning fast performance. It outclasses SCM tools like Subversion, CVS, Perforce, and ClearCase with features like cheap local branching, convenient staging areas, and multiple workflows.
+
+Git website: [git-scm.com](http://git-scm.com/)
+
+## Learning
+- [Try Git](https://try.github.io/levels/1/challenges/1)
+- [Git Book](http://git-scm.com/book/en/v2)
+- [Tech Talk: Linus Torvalds on git](https://www.youtube.com/watch?v=4XpnKHJAok8)
+- [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
