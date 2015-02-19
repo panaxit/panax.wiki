@@ -59,4 +59,5 @@
         - [[Hudson CI|Hudson-CI]]
     - Running Demos
         - [[Kitchen Sink|Kitchen-Sink]]
+        - [[ToDo App|ToDo-App]]
         - [[Human Talent|Human-Talent]]
