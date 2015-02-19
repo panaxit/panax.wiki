@@ -1,4 +1,6 @@
-Comprehensive list of useful modules for node.js
+[<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/npm_logo.png">](https://www.npmjs.com/)
+
+> Comprehensive list of useful modules for node.js
 
 # Tools
 
