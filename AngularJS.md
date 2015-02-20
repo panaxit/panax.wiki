@@ -23,13 +23,18 @@
 - http://www.jokecamp.com/blog/what-has-angularjs-ever-done-for-us/
 - https://thinkster.io/
 
+## Opinionated Articles
+- https://medium.com/opinionated-angularjs/scalable-code-organization-in-angularjs-9f01b594bf06
+- https://medium.com/@mattlanham/authentication-with-angularjs-4e927af3a15f
+- https://medium.com/opinionated-angularjs/techniques-for-authentication-in-angularjs-applications-7bbf0346acec
+
 ## Tooling
 - http://yeoman.io/
 - http://bower.io/
 - http://gruntjs.com/
 - http://gulpjs.com/
 
-##Testing
+## Testing
 - https://egghead.io/lessons/angularjs-testing-overview
 - http://yeoman.io/codelab/write-unit-tests.html
 - http://andyshora.com/unit-testing-best-practices-angularjs.html
@@ -49,6 +54,7 @@
 - https://docs.angularjs.org/api/ngRoute
 - https://github.com/angular-ui/ui-router
 - http://www.ng-newsletter.com/posts/angular-ui-router.html
+- https://medium.com/opinionated-angularjs/advanced-routing-and-resolves-a2fcbf874a1c
 
 #### Nav Trees
 - https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
