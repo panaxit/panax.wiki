@@ -74,8 +74,3 @@
 
 #### Gantt
 - http://angular-gantt.github.io/angular-gantt/index.html
-
-## MEAN Stack
-- http://mean.io/#!/
-- http://meanjs.org/
-- https://scotch.io/tutorials/setting-up-a-mean-stack-single-page-application
