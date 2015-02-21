@@ -25,8 +25,10 @@
 
 ## Opinionated Articles
 - https://medium.com/opinionated-angularjs/scalable-code-organization-in-angularjs-9f01b594bf06
-- https://medium.com/@mattlanham/authentication-with-angularjs-4e927af3a15f
 - https://medium.com/opinionated-angularjs/techniques-for-authentication-in-angularjs-applications-7bbf0346acec
+- https://medium.com/@mattlanham/authentication-with-angularjs-4e927af3a15f
+- http://www.frederiknakstad.com/2013/01/21/authentication-in-single-page-applications-with-angular-js/
+- http://brewhouse.io/blog/2014/12/09/authentication-made-simple-in-single-page-angularjs-applications.html
 
 ## Tooling
 - http://yeoman.io/
