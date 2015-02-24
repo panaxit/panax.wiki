@@ -70,6 +70,8 @@ PARAMETERS:
 - `mode`
 - ...
 
+WIP
+
 ## CRUD  (for: *html, extjs, angularjs*)
 
 ### *GET* `/api/read`
@@ -86,6 +88,8 @@ PARAMETERS:
 - `controlType`
 - `mode`
 - ...
+
+WIP
 
 ### *POST* `/api/create`
 
