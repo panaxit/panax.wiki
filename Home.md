@@ -1,6 +1,7 @@
 # Welcome to Panax wiki!
 
 1. **Getting Started**
+    - [[Glossary|Glossary]]
     - Introduction
        - [[Service-oriented architecture|Panax-SOA]]
     - PanaxDB `[db engine]`
