@@ -11,8 +11,8 @@
 	 */
 	exports.ui = {
 
-		hostname: '<HOSTNAME>',
-		port: <PORT>,
+		hostname: 'localhost',
+		port: 3000,
 		username: '<USERNAME>',
 		password: '<PASSWORD>',
 
@@ -24,7 +24,8 @@
 			// Ext JS 5
 			extjs: {
 				root: path.join(__dirname, '..', '..', 'panaxui-extjs'),
-				cache: path.join(__dirname, '..', '..', 'panaxui-extjs', 'cache', 'app')
+				cache: path.join(__dirname, '..', '..', 'panaxui-extjs', 'cache', 'app'),
+				other: []
 			}
 		}
 	};
