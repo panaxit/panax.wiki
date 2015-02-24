@@ -2,7 +2,7 @@
 
     git clone https://.../panaxui-extjs.git
 
-# 2. Configure
+# 2. Configure (in the backend)
 
 #### `panaxui-api-node/config/panax.js` 
 
