@@ -5,7 +5,7 @@
        - [[Service-oriented architecture|Panax-SOA]]
     - PanaxDB `[db engine]`
     - PanaxUI `[ui engine]`
-       - API `[api server]`
+       - API `[api backend]`
           - Node.js
           - ASP
        - GUI `[gui client]`
@@ -21,7 +21,7 @@
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
         - [[JSON|JSON]]
         - [[Testing|Testing]]
-    - Server-side
+    - Backend
         - ASP
         - [[Node.js|Node.js]]
             - [[Videos|Node.js-Videos]]
