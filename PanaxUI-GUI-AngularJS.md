@@ -4,7 +4,15 @@
 
 # 2. Install dependencies
 
-WIP (npm, bower)
+    npm install
+
+    bower install
+
+# 4. Build & Test
+
+    grunt test
+
+If all tests passed grunt will build the application under `dist` directory
 
 # 3. Configure (in the backend)
 
@@ -28,10 +36,7 @@ WIP (npm, bower)
 		    // AngularJS
 			ng: {
 				root: path.join(__dirname, '..', '..', 'panaxui-angularjs', 'app', 'dist'),
-				other: [{
-					url: '/bower_components',
-					path: path.join(__dirname, '..', '..', 'panaxui-angularjs', 'bower_components')
-				}]
+				other: []
 			}
 		}
 	};
