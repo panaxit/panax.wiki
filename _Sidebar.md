@@ -1,6 +1,7 @@
 #[Home](/panaxit/panax/wiki)
 
 ### Getting Started
+- [[Glossary|Glossary]]
 - Introduction
     - [[Service-oriented architecture|Panax-SOA]]
 
