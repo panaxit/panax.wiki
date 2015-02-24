@@ -28,7 +28,6 @@ WIP (npm, bower)
 		    // AngularJS
 			ng: {
 				root: path.join(__dirname, '..', '..', 'panaxui-angularjs', 'app', 'dist'),
-				// cache // not used in angularjs (so-far)
 				other: [{
 					url: '/bower_components',
 					path: path.join(__dirname, '..', '..', 'panaxui-angularjs', 'bower_components')
