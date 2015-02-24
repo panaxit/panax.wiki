@@ -1,6 +1,8 @@
-# Session
+# API endpoints 
 
-## `/api/session/login`
+## Session
+
+### *POST* `/api/session/login`
 > Login to the server an create a session
 
 PARAMETERS:
@@ -12,34 +14,48 @@ RETURNS:
 
     {
         "success": true,
-        "data": {
-            "userId": "<USER_ID>"
-        }
+        "action": "login",
+        "data": <SESSION_INFO>
     }
 
 
-## `/api/session/logout`
+### *GET* `/api/session/logout`
 > Logout from the server an delete current session
 
 RETURNS:
 
     {
-        "success": true
+        "success": true,
+        "action": "logout"
     }
 
-## `/api/session/sitemap`
+
+### *GET* `/api/session/info`
+> Get current session's info (used for session persistency in client-side)
+
+RETURNS:
+
+    {
+        "success": true,
+        "action": "info",
+        "data": <SESSION_INFO>
+    }
+
+### *GET* `/api/session/sitemap`
 > Get sitemap for logged user
 
 RETURNS:
 
     {
         "success": true,
+        "action": "sitemap",
         "data": [ <SITEMAP> ]
     }
 
-# Build
 
-## `/api/build`
+## Build (for: *extjs*)
+
+### *GET* `/api/build`
 
 > Build Entity GUI
 
@@ -54,9 +70,9 @@ PARAMETERS:
 - `mode`
 - ...
 
-# CRUD
+## CRUD  (for: *html, extjs, angularjs*)
 
-## `/api/read`
+### *GET* `/api/read`
 
 > Read Entity DATA
 
@@ -71,19 +87,19 @@ PARAMETERS:
 - `mode`
 - ...
 
-## `/api/create`
+### *POST* `/api/create`
 
 WIP
 
-## `/api/update`
+### *PUT* `/api/update`
 
 WIP
 
-## `/api/delete`
+### *DELETE* `/api/delete`
 
 WIP
 
-# Errors
+## Errors
 
 RETURNS:
 
