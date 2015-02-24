@@ -25,7 +25,7 @@ WIP (npm, bower)
 		],
 
 		guis: {
-		// AngularJS
+		    // AngularJS
 			ng: {
 				root: path.join(__dirname, '..', '..', 'panaxui-angularjs', 'app', 'dist'),
 				// cache // not used in angularjs (so-far)
