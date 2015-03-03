@@ -9,7 +9,7 @@
        - API `[api backend]`
           - Node.js
           - ASP
-       - GUI `[gui client]`
+       - GUI `[gui frontend]`
           - HTML5
           - AngularJS
           - ExtJS4
