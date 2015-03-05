@@ -23,3 +23,5 @@
 
 [The 7 Rules for Writing Software That Won’t Die When You Do](https://medium.com/@karan/the-7-rules-for-writing-software-that-wont-die-when-you-do-38ef0a925650)
 > Your software is your legacy. It’s up to you to decide how long that legacy lives for.
+
+[Refactoring](http://sourcemaking.com/refactoring)
