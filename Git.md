@@ -14,3 +14,7 @@ Git website: [git-scm.com](http://git-scm.com/)
 - [Git Book](http://git-scm.com/book/en/v2)
 - [Tech Talk: Linus Torvalds on git](https://www.youtube.com/watch?v=4XpnKHJAok8)
 - [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
+
+## Mirroring / Duplicating
+- http://stackoverflow.com/questions/849308/pull-push-from-multiple-remote-locations/3195446#3195446
+- https://help.github.com/articles/duplicating-a-repository/
