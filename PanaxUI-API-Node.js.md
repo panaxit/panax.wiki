@@ -62,7 +62,9 @@ or use **nodemon**:
 
     DEBUG=express:* nodemon -i cache ./bin/www
 
-or use **forever**: WIP
+or use **forever**:
+
+    forever start ./bin/www
 
 ## Verify API
 
