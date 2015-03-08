@@ -4,7 +4,7 @@
     - [[Glossary|Glossary]]
     - Introduction
        - [[Service-oriented architecture|Panax-SOA]]
-    - PanaxDB `[db engine]`
+    - PanaxDB
         - [[PanaxDB.js|PanaxDB.js]] `[abstract class]`
         - [[PanaxCLI|PanaxCLI]] `[command-line-interface]`
     - PanaxUI
