@@ -5,6 +5,8 @@
     - Introduction
        - [[Service-oriented architecture|Panax-SOA]]
     - PanaxDB `[db engine]`
+        - [[PanaxDB.js|PanaxDB.js]] `[abstract class]`
+        - [[PanaxCLI|PanaxCLI]] `[command-line-interface]`
     - PanaxUI `[ui engine]`
        - API `[api backend]`
           - Node.js
