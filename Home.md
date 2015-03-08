@@ -7,11 +7,11 @@
     - PanaxDB `[db engine]`
         - [[PanaxDB.js|PanaxDB.js]] `[abstract class]`
         - [[PanaxCLI|PanaxCLI]] `[command-line-interface]`
-    - PanaxUI `[ui engine]`
-       - API `[api backend]`
+    - PanaxUI
+       - API Backend
           - Node.js
           - ASP
-       - GUI `[gui frontend]`
+       - GUI Frontend
           - HTML5
           - AngularJS
           - ExtJS4
