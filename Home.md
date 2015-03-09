@@ -13,9 +13,8 @@
           - AngularJS
           - ExtJS5
           - ExtJS4 (legacy)
-    - Tools
-        - [[Panax.js|Panax.js]]
-        - [[PanaxCLI|PanaxCLI]]
+    - [[Panax.js|Panax.js]]
+    - [[PanaxCLI|PanaxCLI]]
 2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [[Git|Git]]
