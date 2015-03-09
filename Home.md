@@ -16,8 +16,8 @@
           - ExtJS5
           - WPF
     - Tools
-        - [[Panax.js|Panax.js]] `[abstract class]`
-        - [[PanaxCLI|PanaxCLI]] `[command-line-interface]`
+        - [[Panax.js|Panax.js]]
+        - [[PanaxCLI|PanaxCLI]]
 2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [[Git|Git]]
