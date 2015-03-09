@@ -5,8 +5,6 @@
     - Introduction
        - [[Service-oriented architecture|Panax-SOA]]
     - PanaxDB
-        - [[PanaxDB.js|PanaxDB.js]] `[abstract class]`
-        - [[PanaxCLI|PanaxCLI]] `[command-line-interface]`
     - PanaxUI
        - API Backend
           - Node.js
@@ -17,6 +15,9 @@
           - ExtJS4
           - ExtJS5
           - WPF
+    - Tools
+        - [[Panax.js|Panax.js]] `[abstract class]`
+        - [[PanaxCLI|PanaxCLI]] `[command-line-interface]`
 2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [[Git|Git]]
