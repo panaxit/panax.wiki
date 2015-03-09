@@ -8,13 +8,11 @@
     - PanaxUI
        - API Backend
           - Node.js
-          - ASP
+          - ASP (legacy)
        - GUI Frontend
-          - HTML5
           - AngularJS
-          - ExtJS4
           - ExtJS5
-          - WPF
+          - ExtJS4 (legacy)
     - Tools
         - [[Panax.js|Panax.js]]
         - [[PanaxCLI|PanaxCLI]]
