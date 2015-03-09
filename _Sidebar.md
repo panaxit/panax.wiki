@@ -4,8 +4,8 @@
 - [[Glossary|Glossary]]
 - Introduction
     - [[Service-oriented architecture|Panax-SOA]]
-- Tools
-    - [[PanaxCLI|PanaxCLI]]
+- [[Panax.js|Panax.js]]
+- [[PanaxCLI|PanaxCLI]]
 
 ### Resources
 - [General Programming](/panaxit/panax/wiki/General-Programming)
