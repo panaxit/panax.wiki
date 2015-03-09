@@ -4,6 +4,8 @@
 - [[Glossary|Glossary]]
 - Introduction
     - [[Service-oriented architecture|Panax-SOA]]
+- PanaxDB
+- PanaxUI
 - [[Panax.js|Panax.js]]
 - [[PanaxCLI|PanaxCLI]]
 
