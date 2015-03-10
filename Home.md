@@ -4,8 +4,8 @@
     - [[Glossary|Glossary]]
     - Introduction
        - [[Service-oriented architecture|Panax-SOA]]
-    - PanaxDB
-    - PanaxUI
+    - [[PanaxDB||PanaxDB]]
+    - [[PanaxUI|PanaxUI]]
        - API Backend
           - Node.js
           - ASP (legacy)
