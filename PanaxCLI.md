@@ -4,32 +4,57 @@
 
 # Usage
 
-## Options
+	$ ./panax-cli -h
 
-    # ./panax-cli
-    
-    Usage:
+	  Usage: panax-cli [options] [command]
 
-    panax-cli COMMAND [--db DBNAME] [command-specific-options]
 
-    Commands:
+	  Commands:
 
-    config
-    cache
-    metadata
+		config      Manage Panax configurations
+		cache       Manage Panax cache
+		metadata    Manage Panax metadata
+		file        Run PanaxCLI commands from batch file
+		help [cmd]  display help for [cmd]
+
+	  PanaxCLI is a Node command-line application that provides an interface to run PanaxDB commands using the abstract class module Panax.js
+
+	  Options:
+
+		-h, --help     output usage information
+		-V, --version  output the version number
 
 ## Config
 
-    # ./panax-cli config
+	$ ./panax-cli config -h
 
-    Options:
+	  Usage: panax-cli-config [options] [command]
 
-    list [<catalogPath> [<columnPath> [<propertyPath|command>]]]
 
-    add <catalogPath> <columnPath> <propertyPath|command> value
+	  Commands:
 
-    remove <catalogPath> [<columnPath>] <propertyPath|command>
+		add         Add configuration
+		remove      Remove configuration
+		list        List configuration(s)
+		help [cmd]  display help for [cmd]
 
+### Config Add
+
+	$ ./panax-cli config add -h
+
+	  Usage: panax-cli-config-add <catalogPath> <columnPath> <propertyPath|command> <value>
+
+### Config Remove
+
+	$ ./panax-cli config remove -h
+
+	  Usage: panax-cli-config-remove <catalogPath> <columnPath> <propertyPath|command>
+
+### Config List
+
+	$ ./panax-cli config list -h
+
+	  Usage: panax-cli-config-list [catalogPath [columnPath]]
 ## Cache
 
     # ./panax-cli cache
