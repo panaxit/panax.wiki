@@ -4,7 +4,7 @@
     - [[Glossary|Glossary]]
     - Introduction
        - [[Service-oriented architecture|Panax-SOA]]
-    - [[PanaxDB||PanaxDB]]
+    - [[PanaxDB|PanaxDB]]
     - [[PanaxUI|PanaxUI]]
        - API Backend
           - Node.js
