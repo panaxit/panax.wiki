@@ -3,7 +3,7 @@
 1. **Getting Started**
     - [[Glossary|Glossary]]
     - Introduction
-       - [[Service-oriented architecture|Panax-SOA]]
+       - [[SOA|Panax-SOA]]
     - [[PanaxDB|PanaxDB]]
     - [[PanaxUI|PanaxUI]]
        - API Backend
