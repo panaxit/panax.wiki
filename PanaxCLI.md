@@ -57,16 +57,30 @@
 	  Usage: panax-cli-config-list [catalogPath [columnPath]]
 ## Cache
 
-    # ./panax-cli cache
+	$ ./panax-cli cache -h
 
-    Options:
+	  Usage: panax-cli-cache [options] [command]
 
-    clear [<catalogPath>]
+
+	  Commands:
+
+		clear       Clear cache
+		help [cmd]  display help for [cmd]
 
 ## Metadata
 
-    # ./panax-cli metadata
+	$ ./panax-cli metadata -h
 
-    Options:
+	  Usage: panax-cli-metadata [options] [command]
 
-    rebuild
+
+	  Commands:
+
+		rebuild     Rebuild metadata
+		help [cmd]  display help for [cmd]
+
+## File
+
+	$ ./panax-cli file -h
+
+	  Usage: panax-cli-file <file.px>
