@@ -84,3 +84,20 @@
 	$ ./panax-cli file -h
 
 	  Usage: panax-cli-file <file.px>
+
+# Example
+
+File **test.px**:
+
+	config list dbo.Logs
+	config add dbo.Logs Nombre @whatever 'I am a test'
+	config list dbo.Logs
+	config remove dbo.Logs Nombre @whatever
+	config list dbo.Logs
+	cache clear
+	metadata rebuild
+
+**Run**:
+
+	$ ./panax-cli file test.px
+	Running Panax commands from `test.px`:
