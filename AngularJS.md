@@ -11,6 +11,7 @@
 - https://docs.angularjs.org/api
 
 ## Learning
+- http://www.angularjsbook.com/
 - https://www.codeschool.com/courses/shaping-up-with-angular-js
 - https://egghead.io/articles/new-to-angularjs-start-learning-here
 - https://egghead.io/technologies/angularjs?order=ASC
@@ -74,3 +75,7 @@
 
 #### Gantt
 - http://angular-gantt.github.io/angular-gantt/index.html
+
+## Towards Angular 2.0
+- https://github.com/johnpapa/angular-styleguide
+- https://medium.com/@tomastrajan/component-paradigm-cf32e94ba78b
