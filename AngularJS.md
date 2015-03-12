@@ -17,6 +17,7 @@
 - https://egghead.io/technologies/angularjs?order=ASC
 
 #### More learning
+- https://www.youtube.com/watch?v=X0VsStcCCM8
 - https://www.youtube.com/watch?v=i9MHigUZKEM&feature=youtu.be
 - https://scotch.io/tutorials/single-page-apps-with-angularjs-routing-and-templating
 - http://info.localytics.com/engineering-blog/angularjs-at-localytics
