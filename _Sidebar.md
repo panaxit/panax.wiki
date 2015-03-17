@@ -1,15 +1,6 @@
 #[Home](/panaxit/panax/wiki)
 
-### Getting Started
-- [[Glossary|Glossary]]
-- Introduction
-    - [[SOA|Panax-SOA]]
-- [[PanaxDB|PanaxDB]]
-- [[PanaxUI|PanaxUI]]
-- [[Panax.js|Panax.js]]
-- [[PanaxCLI|PanaxCLI]]
-
-### Resources
+### Knowledge base
 - [General Programming](/panaxit/panax/wiki/General-Programming)
 - [[Databases|Databases]]
 - [[Git|Git]]
@@ -30,6 +21,15 @@
     - [[ExtJS|Sencha-ExtJS]]
     - [[Bootstrap|Bootstrap]]
     - [[AngularJS|AngularJS]]
+
+### Getting Started
+- [[Glossary|Glossary]]
+- Introduction
+    - [[SOA|Panax-SOA]]
+- [[PanaxDB|PanaxDB]]
+- [[PanaxUI|PanaxUI]]
+- [[Panax.js|Panax.js]]
+- [[PanaxCLI|PanaxCLI]]
 
 ### Development
 - Setup
