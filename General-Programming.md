@@ -25,3 +25,4 @@
 > Your software is your legacy. It’s up to you to decide how long that legacy lives for.
 
 [Refactoring](http://sourcemaking.com/refactoring)
+> A large part of refactoring is composing methods to package code properly. Almost all the time the problems come from methods that are too long. Long methods are troublesome because they often contain lots of information, which gets buried by the complex logic that usually gets dragged in.
