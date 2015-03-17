@@ -1,21 +1,6 @@
 # Welcome to Panax wiki!
 
-1. **Getting Started**
-    - [[Glossary|Glossary]]
-    - Introduction
-       - [[SOA|Panax-SOA]]
-    - [[PanaxDB|PanaxDB]]
-    - [[PanaxUI|PanaxUI]]
-       - API Backend
-          - Node.js
-          - ASP (legacy)
-       - GUI Frontend
-          - AngularJS
-          - ExtJS5
-          - ExtJS4 (legacy)
-    - [[Panax.js|Panax.js]]
-    - [[PanaxCLI|PanaxCLI]]
-2. **Resources**
+1. **Knowledge base**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [[Databases|Databases]]
     - [[Git|Git]]
@@ -39,6 +24,21 @@
         - [[ExtJS|Sencha-ExtJS]]
         - [[Bootstrap|Bootstrap]]
         - [[AngularJS|AngularJS]]
+2. **Getting Started**
+    - [[Glossary|Glossary]]
+    - Introduction
+       - [[SOA|Panax-SOA]]
+    - [[PanaxDB|PanaxDB]]
+    - [[PanaxUI|PanaxUI]]
+       - API Backend
+          - Node.js
+          - ASP (legacy)
+       - GUI Frontend
+          - AngularJS
+          - ExtJS5
+          - ExtJS4 (legacy)
+    - [[Panax.js|Panax.js]]
+    - [[PanaxCLI|PanaxCLI]]
 3. **Development**
     - Setup
         - [[PanaxUI API - Node.js|PanaxUI-API-Node.js]]
