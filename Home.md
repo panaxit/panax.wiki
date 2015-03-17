@@ -32,9 +32,6 @@
             - [[Jenkins CI|Jenkins-CI]]
             - [[Travis CI|Travis-CI]]
             - [[Hudson CI|Hudson-CI]]
-        - Running Demos
-            - [[Kitchen Sink|Kitchen-Sink]]
-            - [[Human Talent|Human-Talent]]
 2. **Getting Started**
     - [[Glossary|Glossary]]
     - Introduction
