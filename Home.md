@@ -25,8 +25,9 @@
     - [[Client-side comparison|Client-side-comparison]]
         - [[ExtJS|Sencha-ExtJS]]
         - [[Bootstrap|Bootstrap]]
-        - [[AngularJS|AngularJS]]
-            - [[UI|AngularJS-UI]]
+        - [[AngularJS 1.x|AngularJS]]
+            - [[angular-schema-form|angular-schema-form]]
+            - [[UI Elements|AngularJS-UI]]
         - [[AngularJS 2.0|AngularJS-2.0]]
     - Deployment
         - Environments & Shipping
