@@ -76,7 +76,3 @@
 
 #### Gantt
 - http://angular-gantt.github.io/angular-gantt/index.html
-
-## Towards Angular 2.0
-- https://github.com/johnpapa/angular-styleguide
-- https://medium.com/@tomastrajan/component-paradigm-cf32e94ba78b
