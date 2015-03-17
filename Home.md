@@ -2,6 +2,8 @@
 
 1. **Knowledge base**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
+    - Agile
+    - SCRUM
     - [[Databases|Databases]]
     - [[Git|Git]]
     - [[XML|XML]]
