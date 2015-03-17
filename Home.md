@@ -26,6 +26,7 @@
         - [[ExtJS|Sencha-ExtJS]]
         - [[Bootstrap|Bootstrap]]
         - [[AngularJS|AngularJS]]
+        - [[AngularJS 2.0|AngularJS-2.0]]
     - Deployment
         - Environments & Shipping
             - [[Docker (containers)|Docker]]
