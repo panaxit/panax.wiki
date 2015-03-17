@@ -17,6 +17,7 @@
     - [[PanaxCLI|PanaxCLI]]
 2. **Resources**
     - [General Programming](/panaxit/panax/wiki/General-Programming)
+    - [[Databases|Databases]]
     - [[Git|Git]]
     - [[XML|XML]]
     - [JavaScript](/panaxit/panax/wiki/JavaScript)
