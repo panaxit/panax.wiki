@@ -25,6 +25,11 @@
 - http://www.jokecamp.com/blog/what-has-angularjs-ever-done-for-us/
 - https://thinkster.io/
 
+## Opinionated Style Guides
+
+https://github.com/johnpapa/angular-styleguide
+https://github.com/toddmotto/angularjs-styleguide
+
 ## Opinionated Articles
 - https://medium.com/opinionated-angularjs/scalable-code-organization-in-angularjs-9f01b594bf06
 - https://medium.com/opinionated-angularjs/techniques-for-authentication-in-angularjs-applications-7bbf0346acec
