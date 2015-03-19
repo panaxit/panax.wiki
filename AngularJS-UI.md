@@ -4,6 +4,8 @@
 - http://mobileangularui.com/
 - http://vitalflux.com/angular-ui-bootstrap-hello-world-code-example/
 
+# Shell
+
 ## Bootstrap
 - https://docs.angularjs.org/guide/bootstrap
 - https://scotch.io/tutorials/how-to-correctly-use-bootstrapjs-and-angularjs-together
@@ -24,11 +26,17 @@
 - http://ncuillery.github.io/angular-breadcrumb
 - https://github.com/ncuillery/angular-breadcrumb/wiki
 
-## Grids
+# Forms
+- https://github.com/angular-ui/ui-select
+- [[angular-schema-form|angular-schema-form]]
+
+# Grids
 - http://ui-grid.info/
 - http://angular-ui.github.io/ng-grid/
 - https://github.com/angular-ui/bower-ui-grid
 - http://bower.io/search/?q=angular-ui-grid
+
+# Misc
 
 ## Gantt
 - http://angular-gantt.github.io/angular-gantt/index.html
