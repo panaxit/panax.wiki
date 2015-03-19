@@ -27,8 +27,11 @@
 - https://github.com/ncuillery/angular-breadcrumb/wiki
 
 # Forms
-- https://github.com/angular-ui/ui-select
+- http://www.forms-angular.org/#/
 - [[angular-schema-form|angular-schema-form]]
+
+## Select
+- https://github.com/angular-ui/ui-select
 
 # Grids
 - http://ui-grid.info/
