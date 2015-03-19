@@ -26,9 +26,10 @@
 - http://ncuillery.github.io/angular-breadcrumb
 - https://github.com/ncuillery/angular-breadcrumb/wiki
 
-# Forms
+# Forms Generation
+- [[angular-schema-form|angular-schema-form]] &#x2713;
 - http://www.forms-angular.org/#/
-- [[angular-schema-form|angular-schema-form]]
+    - Comparison: https://gitter.im/forms-angular/forms-angular?at=550b0d6baf9119b80c94830f
 
 ## Select
 - https://github.com/angular-ui/ui-select
