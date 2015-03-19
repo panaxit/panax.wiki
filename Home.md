@@ -26,8 +26,8 @@
         - [[ExtJS|Sencha-ExtJS]]
         - [[Bootstrap|Bootstrap]]
         - [[AngularJS 1.x|AngularJS]]
-            - [[angular-schema-form|angular-schema-form]]
             - [[UI Elements|AngularJS-UI]]
+            - [[angular-schema-form|angular-schema-form]]
         - [[AngularJS 2.0|AngularJS-2.0]]
     - Deployment
         - Environments & Shipping
