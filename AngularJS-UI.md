@@ -1,16 +1,17 @@
 # AngularJS UI
 
-- http://angular-ui.github.io
-- http://mobileangularui.com/
-- http://vitalflux.com/angular-ui-bootstrap-hello-world-code-example/
-
-# Shell
-
 ## Bootstrap
+- http://angular-ui.github.io  (Bootstrap 3.x directives)
+- http://mgcrea.github.io/angular-strap/ (Bootstrap 3.x directives)
 - https://docs.angularjs.org/guide/bootstrap
 - https://scotch.io/tutorials/how-to-correctly-use-bootstrapjs-and-angularjs-together
 - http://angular-ui.github.io/bootstrap/
 - http://bower.io/search/?q=angular-bootstrap
+- http://vitalflux.com/angular-ui-bootstrap-hello-world-code-example/
+
+## Mobile
+- http://ionicframework.com/
+- http://mobileangularui.com/
 
 ## Routing
 - https://docs.angularjs.org/api/ngRoute
