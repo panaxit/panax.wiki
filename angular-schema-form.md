@@ -15,4 +15,4 @@ http://textalk.github.io/angular-schema-form/#third-party-addons
 ### Select
 
 - UI-Select: https://github.com/networknt/angular-schema-form-ui-select
-- Dynamic (remote) strapselect (angular-strap) and uiselect*: https://github.com/networknt/angular-schema-form-strapselect
+- Dynamic (remote) strapselect (angular-strap): https://github.com/networknt/angular-schema-form-strapselect
