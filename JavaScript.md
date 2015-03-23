@@ -25,3 +25,6 @@ Further Reading:
 - http://en.wikipedia.org/wiki/JavaScript
 - http://yehudakatz.com/2011/08/12/understanding-prototypes-in-javascript/
 - http://docstore.mik.ua/orelly/webprog/jscript/ch08_07.htm
+
+Async JS
+- https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
