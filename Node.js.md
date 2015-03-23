@@ -27,7 +27,6 @@ Node.js website: [nodejs.org](http://nodejs.org/)
     - Solutions: [github.com/benoror/stream-adventure](https://github.com/benoror/stream-adventure)
 
 #### Advanced
-- https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
 - https://docs.nodejitsu.com/articles/getting-started/control-flow/how-to-write-asynchronous-code
     - https://docs.nodejitsu.com/articles/getting-started/control-flow/what-are-callbacks
     - https://docs.nodejitsu.com/articles/getting-started/control-flow/what-are-event-emitters
