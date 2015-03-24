@@ -7,6 +7,7 @@ https://www.scrum.org/
 ## Paid (trial)
 
 https://www.atlassian.com/software/jira
+
 http://www.pivotaltracker.com/
 
 # Resources
