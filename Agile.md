@@ -8,6 +8,8 @@ https://www.scrum.org/
 
 https://www.atlassian.com/software/jira
 
+https://www.atlassian.com/software/jira/agile
+
 http://www.pivotaltracker.com/
 
 ## Free
