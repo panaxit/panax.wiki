@@ -12,6 +12,8 @@ https://www.atlassian.com/software/jira/agile
 
 http://www.pivotaltracker.com/
 
+https://www.blossom.co/
+
 ## Free
 
 https://www.vivifyscrum.com/
