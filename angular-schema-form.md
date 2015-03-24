@@ -11,6 +11,7 @@
 ## Add-ons
 
 http://textalk.github.io/angular-schema-form/#third-party-addons
+https://github.com/Textalk/angular-schema-form/issues/317
 
 ### Select
 
