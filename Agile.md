@@ -14,6 +14,22 @@ http://www.pivotaltracker.com/
 
 https://www.blossom.co/
 
+https://pmrobot.com/
+
+https://jixee.me/
+
+https://www.proofhub.com/
+
+https://sprint.ly/
+
+http://www.aha.io/
+
+https://www.assembla.com/home
+
+http://www.agilezen.com/
+
+http://www.breeze.pm/
+
 ## Free
 
 https://www.vivifyscrum.com/
