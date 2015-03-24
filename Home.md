@@ -1,8 +1,7 @@
 # Welcome to Panax wiki!
 
 1. **Knowledge base**
-    - Agile
-    - [[SCRUM|SCRUM]]
+    - [[Agile|Agile]]
     - [General Programming](/panaxit/panax/wiki/General-Programming)
     - [[Databases|Databases]]
     - [[Git|Git]]
