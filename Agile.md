@@ -1,4 +1,4 @@
-# Get Started
+# Scrum
 
 https://www.scrum.org/
 
