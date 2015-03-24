@@ -6,13 +6,15 @@ https://www.scrum.org/
 
 ## Paid (trial)
 
-https://www.atlassian.com/software/jira
-
 https://www.atlassian.com/software/jira/agile
 
 http://www.pivotaltracker.com/
 
 ## Free
+
+https://www.vivifyscrum.com/
+
+https://taiga.io/
 
 http://www.redmine.org/
 
