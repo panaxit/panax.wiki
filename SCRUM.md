@@ -2,6 +2,13 @@
 
 https://www.scrum.org/
 
+# Software
+
+## Paid (trial)
+
+https://www.atlassian.com/software/jira
+http://www.pivotaltracker.com/
+
 # Resources
 
 http://www.reddit.com/r/agile/comments/2sup3h/agile_experts_do_any_of_you_use_a_physical_scrum/
