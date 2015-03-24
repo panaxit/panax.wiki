@@ -2,6 +2,8 @@
 
 ## Software
 
+Google Trends: http://www.google.com/trends/explore?hl=en-US&q=%22pivotal+tracker%22,+%22jira+agile%22,+proofhub,+sprintly,+agilezen&cmpt=q&tz&tz&content=1
+
 ### Paid (trial)
 
 https://www.atlassian.com/software/jira/agile
