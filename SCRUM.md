@@ -10,6 +10,12 @@ https://www.atlassian.com/software/jira
 
 http://www.pivotaltracker.com/
 
+## Free
+
+http://www.redmine.org/
+
+http://www.collab.net/community/scrumworks
+
 # Resources
 
 http://www.reddit.com/r/agile/comments/2sup3h/agile_experts_do_any_of_you_use_a_physical_scrum/
