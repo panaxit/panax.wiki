@@ -1,12 +1,8 @@
 # Agile Project Management
 
-# Scrum
+## Software
 
-https://www.scrum.org/
-
-# Software
-
-## Paid (trial)
+### Paid (trial)
 
 https://www.atlassian.com/software/jira/agile
 
@@ -30,7 +26,7 @@ http://www.agilezen.com/
 
 http://www.breeze.pm/
 
-## Free
+### Free
 
 https://www.vivifyscrum.com/
 
@@ -42,14 +38,18 @@ http://www.redmine.org/
 
 http://www.collab.net/community/scrumworks
 
-# Resources
+## Scrum
 
-http://www.reddit.com/r/agile/comments/2sup3h/agile_experts_do_any_of_you_use_a_physical_scrum/
+https://www.scrum.org/
 
-# Mexico
+### Mexico
 
 http://bproject.com.mx/
 
 http://scrum.org.mx/
 
 http://www.it-institute.org/scrum-master-certified.html?gclid=CJKH97jjwcQCFQcDvAodUnkAxg
+
+## Resources
+
+http://www.reddit.com/r/agile/comments/2sup3h/agile_experts_do_any_of_you_use_a_physical_scrum/
