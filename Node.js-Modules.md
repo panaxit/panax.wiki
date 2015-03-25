@@ -1,6 +1,15 @@
 [<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/npm_logo.png">](https://www.npmjs.com/)
 
-> Comprehensive list of useful modules for node.js
+# Node Package Manager (NPM)
+> **npm** is a package manager for JavaScript, and is default for Node.js.
+
+[npmjs.com](https://www.npmjs.com)
+
+# node machine
+
+> The machine specification is an open standard for Javascript functions. Each machine has a single, clear purpose—whether it be sending an email, translating a text file, or fetching a web page.
+
+[node-machine.org](http://node-machine.org/)
 
 # Tools
 
