@@ -4,11 +4,23 @@
 
 Google Trends: http://goo.gl/YsvqU4
 
+### Free
+
+http://www.pivotaltracker.com/
+
+https://www.vivifyscrum.com/
+
+https://taiga.io/
+
+http://xamun.com/
+
+http://www.redmine.org/
+
+http://www.collab.net/community/scrumworks
+
 ### Paid (trial)
 
 https://www.atlassian.com/software/jira/agile
-
-http://www.pivotaltracker.com/
 
 https://www.blossom.co/
 
@@ -27,18 +39,6 @@ https://www.assembla.com/home
 http://www.agilezen.com/
 
 http://www.breeze.pm/
-
-### Free
-
-https://www.vivifyscrum.com/
-
-https://taiga.io/
-
-http://xamun.com/
-
-http://www.redmine.org/
-
-http://www.collab.net/community/scrumworks
 
 ## Scrum
 
