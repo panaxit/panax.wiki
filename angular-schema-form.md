@@ -17,3 +17,4 @@ https://github.com/Textalk/angular-schema-form/issues/317
 
 - UI-Select: https://github.com/networknt/angular-schema-form-ui-select
 - Dynamic (remote) strapselect (angular-strap): https://github.com/networknt/angular-schema-form-strapselect
+    - Fork: https://github.com/OptimalBPM/angular-schema-form-dynamic-select
