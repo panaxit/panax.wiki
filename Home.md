@@ -1,5 +1,11 @@
 # Welcome to Panax wiki!
 
+## 0. On-boarding
+## 1. [[Knowledge base|KB]]
+## 2. [[Getting Started|Getting-Started]]
+## 3. [[Development Environment|Development-Environment]]
+## 4. [[Deployment|Deployment]]
+
 1. **Knowledge base**
     - [[Agile|Agile]]
     - [General Programming](/panaxit/panax/wiki/General-Programming)
@@ -51,7 +57,7 @@
           - ExtJS4 (legacy)
     - [[Panax.js|Panax.js]]
     - [[PanaxCLI|PanaxCLI]]
-3. **Development**
+3. **Development Environment**
     - Setup
         - [[PanaxUI API - Node.js|PanaxUI-API-Node.js]]
         - [[PanaxUI GUI - AngularJS|PanaxUI-GUI-AngularJS]]
