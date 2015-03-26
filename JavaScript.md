@@ -21,6 +21,9 @@ Functional Programming
 You Don't Know JS
 > [github.com/getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS)
 
+Javascript World Domination
+> [medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070](https://medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070)
+
 Further Reading:
 - http://en.wikipedia.org/wiki/JavaScript
 - http://yehudakatz.com/2011/08/12/understanding-prototypes-in-javascript/
