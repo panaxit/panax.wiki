@@ -2,7 +2,7 @@
 
 - [[Glossary|Glossary]]
 - Introduction
-   - [[SOA|Panax-SOA]]
+   - [[Service-oriented Architecture|Panax-SOA]]
 - [[PanaxDB|PanaxDB]]
 - [[PanaxUI|PanaxUI]]
    - API Backend
