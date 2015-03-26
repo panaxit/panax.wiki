@@ -8,8 +8,6 @@
 - [JavaScript](/panaxit/panax/wiki/JavaScript)
 	- [[JSON|JSON]]
 	- [[Testing|Testing]]
-- Backend
-	- ASP
 	- [[Node.js|Node.js]]
 		- [[Videos|Node.js-Videos]]
 		- [[Modules|Node.js-Modules]]
@@ -19,14 +17,13 @@
 			- [[node-pate|node-pate]]
 			- [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
 		- [[io.js|io.js]]
-	- Ruby on Rails
-- [[Client-side comparison|Client-side-comparison]]
-	- [[ExtJS|Sencha-ExtJS]]
-	- [[Bootstrap|Bootstrap]]
-	- [[AngularJS 1.x|AngularJS]]
-		- [[UI Elements|AngularJS-UI]]
+	- [[Client-side comparison|Client-side-comparison]]
+	    - [[ExtJS|Sencha-ExtJS]]
+	    - [[Bootstrap|Bootstrap]]
+	    - [[AngularJS 1.x|AngularJS]]
+	    	- [[UI Elements|AngularJS-UI]]
 		- [[angular-schema-form|angular-schema-form]]
-	- [[AngularJS 2.0|AngularJS-2.0]]
+	    - [[AngularJS 2.0|AngularJS-2.0]]
 - Deployment
 	- Environments & Shipping
 		- [[Docker (containers)|Docker]]
