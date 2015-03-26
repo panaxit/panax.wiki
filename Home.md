@@ -1,7 +1,7 @@
 # Welcome to Panax wiki!
 
-## 0. On-boarding
-## 1. [[Knowledge base|KB]]
-## 2. [[Introduction|Intro]]
-## 3. [[Development Environment|Dev]]
-## 4. [[Deployment|Deployment]]
+## On-boarding
+## [[Knowledge base|KB]]
+## [[Introduction|Intro]]
+## [[Development Environment|Dev]]
+## [[Deployment|Deployment]]
