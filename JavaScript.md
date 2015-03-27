@@ -26,6 +26,7 @@ Javascript World Domination
 
 Further Reading:
 - http://en.wikipedia.org/wiki/JavaScript
+- https://github.com/airbnb/javascript/blob/master/README.md
 - http://yehudakatz.com/2011/08/12/understanding-prototypes-in-javascript/
 - http://docstore.mik.ua/orelly/webprog/jscript/ch08_07.htm
 
