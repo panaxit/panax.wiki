@@ -44,6 +44,8 @@ http://www.breeze.pm/
 
 https://www.scrum.org/
 
+http://www.xsolve.pl/blog/how-to-build-an-efficient-remote-scrum-team-scrum-masters-view/
+
 ### Mexico
 
 http://bproject.com.mx/
