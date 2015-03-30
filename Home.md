@@ -2,6 +2,6 @@
 
 ## [[On-boarding|On-boarding]]
 ## [[Knowledge base|KB]]
-## [[Introduction|Intro]]
+## [[Guide|Guide]]
 ## [[Development Environment|Dev]]
 ## [[Deployment|Deployment]]
