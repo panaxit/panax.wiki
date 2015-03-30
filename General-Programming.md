@@ -26,3 +26,6 @@
 
 [Refactoring](http://sourcemaking.com/refactoring)
 > A large part of refactoring is composing methods to package code properly. Almost all the time the problems come from methods that are too long. Long methods are troublesome because they often contain lots of information, which gets buried by the complex logic that usually gets dragged in.
+
+[Learning the Web](https://developer.mozilla.org/en-US/Learn)
+> Do you want to make your own websites and web apps? You've come to the right place! There's a lot to learn about web design and development, but don't worry. We're here to help you, whether you're just picking up a bit of code or becoming a full-fledged professional developer.
