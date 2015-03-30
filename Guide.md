@@ -1,4 +1,4 @@
-# Introduction
+# Guide
 
 - [[Glossary|Glossary]]
 - Introduction
