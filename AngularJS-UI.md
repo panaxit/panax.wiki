@@ -38,9 +38,7 @@
 
 # Grids
 - http://ui-grid.info/
-- http://angular-ui.github.io/ng-grid/
-- https://github.com/angular-ui/bower-ui-grid
-- http://bower.io/search/?q=angular-ui-grid
+- http://www.angulargrid.com/why-the-world-needed-another-angularjs-grid/
 
 # Misc
 
