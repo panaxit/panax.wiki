@@ -24,6 +24,9 @@ https://registry.hub.docker.com/_/node/
 
 https://docs.docker.com/installation/windows/
 
+http://anandmanisankar.com/posts/container-docker-PaaS-microservices/
+
+
 ### Linux
 
 http://www.infoworld.com/article/2847665/linux/four-ways-docker-is-remaking-linux.html
