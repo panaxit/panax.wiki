@@ -22,8 +22,8 @@
 	    - [[Bootstrap|Bootstrap]]
 	    - [[AngularJS 1.x|AngularJS]]
 	    	- [[UI Elements|AngularJS-UI]]
-	    	- [[UI-Grid|ui-grid]]
-	    	- [[angular-schema-form|angular-schema-form]]
+	    	    - [[UI-Grid|ui-grid]]
+	    	    - [[angular-schema-form|angular-schema-form]]
 	    - [[AngularJS 2.0|AngularJS-2.0]]
 - Deployment
 	- Environments & Shipping
