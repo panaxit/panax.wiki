@@ -26,6 +26,7 @@ https://docs.docker.com/installation/windows/
 
 http://anandmanisankar.com/posts/container-docker-PaaS-microservices/
 
+http://anandmanisankar.com/posts/docker-container-nginx-node-redis-example/
 
 ### Linux
 
