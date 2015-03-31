@@ -32,3 +32,8 @@ Further Reading:
 
 Async JS
 - https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
+
+# ES6
+
+Using ECMAScript 6 today
+- [www.2ality.com/2014/08/es6-today.html](http://www.2ality.com/2014/08/es6-today.html)
