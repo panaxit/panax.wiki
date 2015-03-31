@@ -44,3 +44,7 @@
 
 ## Gantt
 - http://angular-gantt.github.io/angular-gantt/index.html
+
+## Material Design
+- https://material.angularjs.org/#/
+- http://kushagragour.in/lab/ctajs/
