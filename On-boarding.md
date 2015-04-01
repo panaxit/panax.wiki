@@ -2,4 +2,6 @@
 
 # Work in progress...
 
-## 1. [This Wiki!](https://github.com/panaxit/panax/wiki)
+## 0. [README.md](https://github.com/panaxit/panax/blob/master/README.md)
+
+## 1. [This Wiki](https://github.com/panaxit/panax/wiki)
