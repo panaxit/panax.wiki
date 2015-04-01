@@ -1,6 +1,6 @@
 # Guide
 
-- Intro
+- [[Intro|#Intro]]
    - [[Service-oriented Architecture|Panax-SOA]]
 - [[PanaxDB|PanaxDB]]
 - [[PanaxUI|PanaxUI]]
