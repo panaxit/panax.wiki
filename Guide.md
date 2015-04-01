@@ -2,8 +2,8 @@
 
 - [Intro](#Intro)
    - [[Service-oriented Architecture|Panax-SOA]]
-- [[PanaxDB|PanaxDB]]
-- [[PanaxUI|PanaxUI]]
+- [PanaxDB](#PanaxDB)
+- [PanaxUI](#PanaxUI)
    - API Backend
 	  - Node.js
 	  - ASP (legacy)
@@ -11,9 +11,9 @@
 	  - AngularJS
 	  - ExtJS5
 	  - ExtJS4 (legacy)
-- [[Panax.js|Panax.js]]
-- [[PanaxCLI|PanaxCLI]]
-- [[Glossary|Glossary]]
+- [PanaxJS](#PanaxJS)
+- [PanaxCLI](#PanaxCLI)
+- [Glossary](#Glossary)
 
 ---
 
