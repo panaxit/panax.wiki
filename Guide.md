@@ -1,6 +1,5 @@
 # Guide
 
-- [[Glossary|Glossary]]
 - Introduction
    - [[Service-oriented Architecture|Panax-SOA]]
 - [[PanaxDB|PanaxDB]]
@@ -14,3 +13,4 @@
 	  - ExtJS4 (legacy)
 - [[Panax.js|Panax.js]]
 - [[PanaxCLI|PanaxCLI]]
+- [[Glossary|Glossary]]
