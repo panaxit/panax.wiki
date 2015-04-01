@@ -1,3 +1,0 @@
-# Description
-
-> PanaxDB Abstraction Class
