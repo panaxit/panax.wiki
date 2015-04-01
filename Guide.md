@@ -19,6 +19,7 @@ Everything is done and reflected **on-the-fly** allowing **agile prototyping & b
 
 Panax' aim is to be **agnostic of database vendor, backend and user interface**, exploiting **state-of-the-art technologies**, like Node.js and AngularJS, and allowing **high extensibility** to new frameworks/technologies to come.
 
+> See: [[Panax' Service-oriented Architecture|Panax-SOA]]
 ## PanaxDB
 
 PanaxDB is the **core technology of Panax**, which is an **enhancement layer (add-on) for your relational database**.
