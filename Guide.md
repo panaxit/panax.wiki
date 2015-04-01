@@ -11,21 +11,21 @@
 
 # Intro
 
-Panax is a tool for **automatic generation of business applications** based on solid **relational data models**.
+Panax is a tool for automatic generation of business applications based on solid relational data models.
 
-A detailed **configuration-driven** framework allows a **high customization level** and **complex business-rules**.
+A detailed configuration-driven framework allows a high customization level and complex business-rules.
 
-Everything is done and reflected **on-the-fly** allowing **agile prototyping & building of applications**.
+Everything is done and reflected on-the-fly, allowing agile prototyping & building of applications.
 
-Panax' aim is to be **agnostic of database vendor, backend and user interface**, exploiting **state-of-the-art technologies**, like Node.js and AngularJS, and allowing **high extensibility** to new frameworks/technologies to come.
+Panax' aim is to be agnostic of database vendor, backend and user interface, exploiting state-of-the-art technologies, like Node.js and AngularJS, and allowing high extensibility to new frameworks/technologies to come.
 
 > See: [[Panax' Service-oriented Architecture|Panax-SOA]]
 
 ## PanaxDB
 
-PanaxDB is the **core technology of Panax**, which is an **enhancement layer (add-on) for your relational database**.
+PanaxDB is the core technology of Panax, which is an enhancement layer (add-on) for your relational database.
 
-It provides an API layer to interact with the database that adds several **super powers**:
+It provides an API layer to interact with the database that adds several _super powers_:
   - Advanced scaffolding
   - Metadata heuristics
   - Automation
@@ -44,7 +44,8 @@ Get XML output for an entity, consist of 3 parts:
 
 Example call:
 
-    getXmlData @TableName='Employee', @ControlType=formView, @Mode=readonly, @Filters='Id=377', @output='json', @getStructure=1, @getData=1
+    getXmlData @TableName='Employee', @ControlType=formView, @Mode=readonly,
+               @Filters='Id=377', @output='json', @getStructure=1, @getData=1
 
 
 Example XML output:
