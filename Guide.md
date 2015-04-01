@@ -1,7 +1,6 @@
 # README
 
 - [Intro](#intro)
-   - [[Service-oriented Architecture|Panax-SOA]]
 - [PanaxDB](#panaxdb)
 - [PanaxUI](#panaxui)
 - [PanaxJS](#panaxjs)
