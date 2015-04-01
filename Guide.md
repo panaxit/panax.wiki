@@ -1,4 +1,4 @@
-# Guide
+# README
 
 - [Intro](#intro)
    - [[Service-oriented Architecture|Panax-SOA]]
