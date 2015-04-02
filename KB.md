@@ -33,4 +33,4 @@
 		- [[Jenkins CI|Jenkins-CI]]
 		- [[Travis CI|Travis-CI]]
 		- [[Hudson CI|Hudson-CI]]
-                - [[Code Climate|Code-Climate]]
+		- [[Code Climate|Code-Climate]]
