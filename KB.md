@@ -29,7 +29,8 @@
 	- Environments & Shipping
 		- [[Docker (containers)|Docker]]
 		- [[Vagrant (vm's)|Vagrant]]
-	- Continuos Integration
+	- Code Quality & Continuos Integration
 		- [[Jenkins CI|Jenkins-CI]]
 		- [[Travis CI|Travis-CI]]
 		- [[Hudson CI|Hudson-CI]]
+                - [[Code Climate|Code-Climate]]
