@@ -6,6 +6,6 @@
 
 ## 1. [This Wiki](https://github.com/panaxit/panax/wiki)
 
-### 1.1.  [[PanaxDB|PanaxDB]])
+### 1.1.  [[PanaxDB|PanaxDB]]
 
-### 1.2.  [[PanaxUI|PanaxUI]])
+### 1.2.  [[PanaxUI|PanaxUI]]
