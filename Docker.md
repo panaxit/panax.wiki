@@ -22,6 +22,8 @@ https://www.youtube.com/watch?v=Av2Umb6nELU
 
 https://registry.hub.docker.com/_/node/
 
+http://www.rightscale.com/blog/cloud-management-best-practices/docker-vs-vms-combining-both-cloud-portability-nirvana
+
 https://docs.docker.com/installation/windows/
 
 http://anandmanisankar.com/posts/container-docker-PaaS-microservices/
