@@ -27,6 +27,7 @@ https://scotch.io/tutorials/manage-front-end-resources-with-bower
 - http://www.josebalius.com/why-i-stopped-using-ng-grid-and-rolled-my-own-- with-reactjs/
 - http://dariocravero.github.io/react-live/
 - https://github.com/mikechau/react-primer-draft/blob/master/README.md
+- https://medium.com/@PhilPlckthun/react-to-this-nonsense-and-move-on-3d9f9111a77d
 
 ###### React Native
 
