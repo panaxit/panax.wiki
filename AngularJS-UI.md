@@ -43,7 +43,9 @@
 # Misc
 
 ## Gantt
-- http://angular-gantt.github.io/angular-gantt/index.html
+- https://www.angular-gantt.com/
+    - http://angular-gantt.github.io/angular-gantt/index.html
+    - https://github.com/angular-gantt/angular-gantt
 
 ## Material Design
 - https://material.angularjs.org/#/
