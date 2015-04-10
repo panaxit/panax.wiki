@@ -47,6 +47,12 @@
     - http://angular-gantt.github.io/angular-gantt/index.html
     - https://github.com/angular-gantt/angular-gantt
 
+## Themes
+
+- https://bootswatch.com/
+    - http://dbtek.github.io/bootswatch-dist/#/
+    - https://bootswatch.com/flatly/
+
 ## Material Design
 - https://material.angularjs.org/#/
 - http://kushagragour.in/lab/ctajs/
