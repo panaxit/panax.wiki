@@ -20,8 +20,10 @@
 - https://medium.com/opinionated-angularjs/advanced-routing-and-resolves-a2fcbf874a1c
 
 ## Nav Trees
-- https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
 - http://bower.io/search/?q=nav-tree
+- https://github.com/nickperkinslondon/angular-bootstrap-nav-tree
+    - https://github.com/nickperkinslondon/angular-bootstrap-nav-tree/network
+        - https://github.com/zanitete/angular-bootstrap-nav-tree
 
 ## Breadcrumb
 - http://ncuillery.github.io/angular-breadcrumb
