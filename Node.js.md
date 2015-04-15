@@ -37,3 +37,4 @@ Node.js website: [nodejs.org](http://nodejs.org/)
 - http://strongloop.com/strongblog/modular-node-js-express/
 - http://blog.mixu.net/2011/02/02/essential-node-js-patterns-and-snippets/
 - http://blog.ragingflame.co.za/2015/4/1/how-i-build-nodejs-applications
+- https://github.com/caolan/async
