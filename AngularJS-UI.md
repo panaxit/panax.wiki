@@ -34,6 +34,7 @@
     - https://gitter.im/Textalk/angular-schema-form?at=555214f100ed57993752bf55
 - [angular-formly](http://angular-formly.com/#/)
     - https://gitter.im/formly-js/angular-formly?at=555214f7f853e7f14c2b7ecf
+    - https://gitter.im/formly-js/angular-formly?at=55523570f853e7f14c2b84ba
 - http://www.forms-angular.org/#/
     - https://gitter.im/forms-angular/forms-angular?at=550b0d6baf9119b80c94830f
 - Comparison sheet:
