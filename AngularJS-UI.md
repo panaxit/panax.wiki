@@ -30,8 +30,11 @@
 - https://github.com/ncuillery/angular-breadcrumb/wiki
 
 # Forms Generation
-- Comparison: https://docs.google.com/spreadsheets/d/1hTggT67dewnUdqQ9Dq6SlyN2P47QscPztwNCPg1bpWo/edit#gid=0
 - [[angular-schema-form|angular-schema-form]] &#x2713;
+- [angular-formly](http://angular-formly.com/#/)
+- Comparison:
+    - https://docs.google.com/spreadsheets/d/19p94iZGEgPXafsadTO3EcNTlA5T0hPNgD_9-PhzEhhE/edit?usp=sharing
+    - https://docs.google.com/spreadsheets/d/1hTggT67dewnUdqQ9Dq6SlyN2P47QscPztwNCPg1bpWo/edit#gid=0
 - http://www.forms-angular.org/#/
     - Comparison: https://gitter.im/forms-angular/forms-angular?at=550b0d6baf9119b80c94830f
 
