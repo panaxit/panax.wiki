@@ -36,7 +36,6 @@
 - http://www.forms-angular.org/#/
     - https://gitter.im/forms-angular/forms-angular?at=550b0d6baf9119b80c94830f
 - Comparison sheet:
-    - https://docs.google.com/spreadsheets/d/19p94iZGEgPXafsadTO3EcNTlA5T0hPNgD_9-PhzEhhE/edit?usp=sharing
     - https://docs.google.com/spreadsheets/d/1hTggT67dewnUdqQ9Dq6SlyN2P47QscPztwNCPg1bpWo/edit#gid=0
 
 ## Select
