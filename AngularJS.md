@@ -27,8 +27,8 @@
 
 ## Opinionated Style Guides
 
-https://github.com/johnpapa/angular-styleguide
-https://github.com/toddmotto/angularjs-styleguide
+- https://github.com/johnpapa/angular-styleguide
+- https://github.com/toddmotto/angularjs-styleguide
 
 ## Opinionated Articles
 - https://medium.com/opinionated-angularjs/scalable-code-organization-in-angularjs-9f01b594bf06
