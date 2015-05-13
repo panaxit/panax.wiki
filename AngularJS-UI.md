@@ -30,7 +30,7 @@
 - https://github.com/ncuillery/angular-breadcrumb/wiki
 
 # Forms Generation
-- [[angular-schema-form|angular-schema-form]] &#x2713;
+- [[angular-schema-form|angular-schema-form]]
     - https://gitter.im/Textalk/angular-schema-form?at=555214f100ed57993752bf55
 - [angular-formly](http://angular-formly.com/#/)
     - https://gitter.im/formly-js/angular-formly?at=555214f7f853e7f14c2b7ecf
