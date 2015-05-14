@@ -8,8 +8,6 @@
 ## Learning
 
 - http://docs.angular-formly.com
-- http://docs.angular-formly.com/v6.4.0/docs/learn-angular-formly
-- http://docs.angular-formly.com/v6.4.0/docs/getting-started
 
 ## Other
 
