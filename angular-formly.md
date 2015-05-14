@@ -14,3 +14,4 @@
 ## Other
 
 - http://angular-formly.com/#/example/very-advanced/oim
+- https://github.com/formly-js/angular-formly-templates-bootstrap
