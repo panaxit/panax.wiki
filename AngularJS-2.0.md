@@ -8,6 +8,7 @@ https://angular.io/
 - https://scotch.io/bar-talk/the-best-news-from-angulars-ng-conf-2015
 - https://egghead.io/lessons/angularjs-angular-2-template-syntax
 - http://jaysoo.ca/2015/03/30/container-component-pattern-in-angular-1/
+- https://medium.com/@tomastrajan/model-pattern-for-angular-js-67494389d6f
 
 # ES6
 
