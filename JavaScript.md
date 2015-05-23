@@ -39,3 +39,9 @@ Async JS
 
 Using ECMAScript 6 today
 - [www.2ality.com/2014/08/es6-today.html](http://www.2ality.com/2014/08/es6-today.html)
+
+Overview of ECMAScript 6 features
+- [github.com/lukehoban/es6features](https://github.com/lukehoban/es6features)
+
+Javascript at 20
+- [brendaneich.github.io/ModernWeb.tw-2015](http://brendaneich.github.io/ModernWeb.tw-2015/)
