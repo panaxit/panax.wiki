@@ -24,6 +24,9 @@ You Don't Know JS
 Javascript World Domination
 > [medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070](https://medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070)
 
+Javascript at 20
+- [brendaneich.github.io/ModernWeb.tw-2015](http://brendaneich.github.io/ModernWeb.tw-2015/)
+
 Further Reading:
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript
@@ -42,6 +45,3 @@ Using ECMAScript 6 today
 
 Overview of ECMAScript 6 features
 - [github.com/lukehoban/es6features](https://github.com/lukehoban/es6features)
-
-Javascript at 20
-- [brendaneich.github.io/ModernWeb.tw-2015](http://brendaneich.github.io/ModernWeb.tw-2015/)
