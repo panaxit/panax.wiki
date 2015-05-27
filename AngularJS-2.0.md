@@ -1,7 +1,7 @@
 # Get Started
 
-https://angular.io/
-http://chariotsolutions.com/screencast/philly-ete-215-6-kent-c-dodds-angular-2-built-for-huge-long-lasting-applications/
+- https://angular.io/
+- http://chariotsolutions.com/screencast/philly-ete-215-6-kent-c-dodds-angular-2-built-for-huge-long-lasting-applications/
 
 # Transition
 
