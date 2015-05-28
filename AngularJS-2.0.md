@@ -4,7 +4,7 @@
 
 # Talks
 - http://chariotsolutions.com/screencast/philly-ete-215-6-kent-c-dodds-angular-2-built-for-huge-long-lasting-applications/
-- http://slides.com/kentcdodds/ng2-introduction#/4
+    - http://slides.com/kentcdodds/ng2-introduction#/4
 
 # Transition
 
