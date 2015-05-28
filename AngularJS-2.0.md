@@ -10,6 +10,8 @@
     - https://www.youtube.com/watch?v=AbunztfV5vU
     - https://www.youtube.com/watch?v=vecg70fPDFw
     - https://www.youtube.com/watch?v=DGT3Htcqygk
+- https://www.youtube.com/playlist?list=PLm8AiPM1Wf5KhO12ggjJjQmFzqirlNUvY
+    - https://www.youtube.com/watch?v=DGT3Htcqygk
 
 # Articles
 
