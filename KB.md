@@ -26,6 +26,7 @@
 	    	    - [[angular-formly|angular-formly]]
 	    	    - [[angular-schema-form|angular-schema-form]]
 	    - [[AngularJS 2.0|AngularJS-2.0]]
+            - [[Polymer|Polymer]]
 - Deployment
 	- Environments & Shipping
 		- [[Docker (containers)|Docker]]
