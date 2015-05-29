@@ -1,6 +1,7 @@
 # Get Started
 
 - https://www.polymer-project.org/1.0/
+- https://elements.polymer-project.org/
 
 # Polycasts
 
