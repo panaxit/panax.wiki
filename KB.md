@@ -37,3 +37,4 @@
 		- [[Travis CI|Travis-CI]]
 		- [[Hudson CI|Hudson-CI]]
 		- [[Code Climate|Code-Climate]]
+                - [[Coveralls.io|Coveralls.io]]
