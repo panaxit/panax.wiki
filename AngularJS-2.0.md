@@ -12,6 +12,7 @@
     - https://www.youtube.com/watch?v=DGT3Htcqygk
 - https://www.youtube.com/playlist?list=PLm8AiPM1Wf5KhO12ggjJjQmFzqirlNUvY
     - https://www.youtube.com/watch?v=DGT3Htcqygk
+- https://www.youtube.com/watch?v=fRJIJU-K6o8
 
 # Articles
 
