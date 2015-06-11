@@ -1,9 +1,3 @@
-## Unit Testing
-
-> Software testing method by which individual **units of source code** are tested to determine whether they are fit for use.
-
-Source: [Wikipedia](http://en.wikipedia.org/wiki/Unit_testing)
-
 ## Test-driven Development (TDD)
 
 <img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/tdd.gif" height="256" align="right">
@@ -23,3 +17,21 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/Test-driven_development)
 > Jasmine is a **[behavior-driven development](http://en.wikipedia.org/wiki/Behavior-driven_development) framework for testing JavaScript code**. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests.
 
 Jasmine website: [jasmine.github.io](http://jasmine.github.io/)
+
+## Testing Levels
+
+- http://stackoverflow.com/questions/4904096/whats-the-difference-between-unit-functional-acceptance-and-integration-test
+- http://programmers.stackexchange.com/questions/48237/what-is-an-integration-test-exactly
+- http://en.wikipedia.org/wiki/Software_testing#Testing_levels
+
+### Unit Testing
+
+> Software testing method by which individual **units of source code** are tested to determine whether they are fit for use.
+
+Source: [Wikipedia](http://en.wikipedia.org/wiki/Unit_testing)
+
+### Integration Testing
+
+> Software testing method by which **individual software modules are combined and tested as a group**.
+
+Source: [Wikipedia](http://en.wikipedia.org/wiki/Integration_testing)
