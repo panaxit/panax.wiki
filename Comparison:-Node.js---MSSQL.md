@@ -19,3 +19,7 @@
 <http://patriksimek.github.io/node-mssql/>
 
 <https://www.npmjs.com/package/mssql>
+
+### Edge.js
+
+- http://blog.codeship.com/node-js-sql-server-edge-js/
