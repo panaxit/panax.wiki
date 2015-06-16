@@ -58,7 +58,7 @@ Source: [Wikipedia](https://en.wikipedia.org/wiki/Continuous_integration)
 
 Source: [Wikipedia](https://en.wikipedia.org/wiki/Continuous_delivery)
 
-### Services & supported databases
+#### Services & supported databases
 
 - http://docs.travis-ci.com/user/database-setup/
 - https://codeship.com/documentation/databases/
