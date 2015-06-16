@@ -48,4 +48,7 @@ Source: [Wikipedia](https://en.wikipedia.org/wiki/Code_coverage)
 
 - http://cmme.org/tdumitrescu/blog/2014/02/node-sql-testing/
 - https://www.youtube.com/watch?v=CQ766-miGQ4&feature=youtu.be
+- https://docs.angularjs.org/guide/unit-testing
 - http://angular-formly.com/#/example/other/testing
+- http://angular.github.io/protractor/#/
+    - https://docs.angularjs.org/guide/e2e-testing
