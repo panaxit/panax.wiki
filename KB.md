@@ -4,7 +4,7 @@
 - [General Programming](/panaxit/panax/wiki/General-Programming)
 - [[XML|XML]]
 - [[Databases|Databases]]
-- [[Git|Git]]
+- [[Version Control: Git|Git]]
 - [[Testing & Quality Assurance|Testing]]
 - [JavaScript](/panaxit/panax/wiki/JavaScript)
 	- [[JSON|JSON]]
