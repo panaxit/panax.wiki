@@ -64,6 +64,7 @@ Source: [Wikipedia](https://en.wikipedia.org/wiki/Continuous_delivery)
 - https://codeship.com/documentation/databases/
 - http://shippable-docs-20.readthedocs.org/en/latest/config.html#common-tools
 - https://circleci.com/docs/environment#databases
+- https://docs.snap-ci.com/the-ci-environment/databases/relational/
 - https://confluence.atlassian.com/display/BAMBOO/Supported+platforms
 
 # Articles
