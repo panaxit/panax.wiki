@@ -35,3 +35,15 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/Unit_testing)
 > Software testing method by which **individual software modules are combined and tested as a group**.
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/Integration_testing)
+
+## Code Coverage
+
+> Measure used to describe the **degree to which the source code of a program is tested by a particular test suite**. A program with high code coverage has been more thoroughly tested and has a lower chance of containing software bugs than a program with low code coverage.
+
+Source: [Wikipedia](https://en.wikipedia.org/wiki/Code_coverage)
+
+# Articles
+
+- http://cmme.org/tdumitrescu/blog/2014/02/node-sql-testing/
+- https://www.youtube.com/watch?v=CQ766-miGQ4&feature=youtu.be
+- http://angular-formly.com/#/example/other/testing
