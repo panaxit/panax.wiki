@@ -44,6 +44,28 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/Integration_testing)
 
 Source: [Wikipedia](https://en.wikipedia.org/wiki/Code_coverage)
 
+#### Services
+
+- coveralls.io
+
+## Continuous Integration & Delivery
+
+> Continuous integration (CI) is the practice, in software engineering, of **merging all developer working copies with a shared mainline** several times a day.
+
+Source: [Wikipedia](https://en.wikipedia.org/wiki/Continuous_integration)
+
+> Continuous Delivery (CD) is a software engineering approach in which teams **keep producing valuable software in short cycles and ensure that the software can be reliably released at any time**.
+
+Source: [Wikipedia](https://en.wikipedia.org/wiki/Continuous_delivery)
+
+### Services & supported databases
+
+- http://docs.travis-ci.com/user/database-setup/
+- https://codeship.com/documentation/databases/
+- http://shippable-docs-20.readthedocs.org/en/latest/config.html#common-tools
+- https://circleci.com/docs/environment#databases
+- https://confluence.atlassian.com/display/BAMBOO/Supported+platforms
+
 # Articles
 
 - http://cmme.org/tdumitrescu/blog/2014/02/node-sql-testing/
