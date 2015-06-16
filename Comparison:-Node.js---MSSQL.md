@@ -23,3 +23,4 @@
 ### Edge.js
 
 - http://blog.codeship.com/node-js-sql-server-edge-js/
+- http://tech.pro/tutorial/1852/how-to-leverage-sql-server-with-nodejs-using-edgejs
