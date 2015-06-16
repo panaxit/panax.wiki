@@ -5,9 +5,9 @@
 - [[Databases|Databases]]
 - [[Git|Git]]
 - [[XML|XML]]
+- [[Testing & Quality Assurance|Testing]]
 - [JavaScript](/panaxit/panax/wiki/JavaScript)
 	- [[JSON|JSON]]
-	- [[Testing|Testing]]
 	- [[Node.js|Node.js]]
 		- [[Videos|Node.js-Videos]]
 		- [[Modules|Node.js-Modules]]
