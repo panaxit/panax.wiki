@@ -66,6 +66,7 @@ Source: [Wikipedia](https://en.wikipedia.org/wiki/Continuous_delivery)
 - https://circleci.com/docs/environment#databases
 - https://docs.snap-ci.com/the-ci-environment/databases/relational/
 - https://confluence.atlassian.com/display/BAMBOO/Supported+platforms
+    - https://confluence.atlassian.com/display/BAMBOO/Microsoft+SQL+Server
 
 # Articles
 
