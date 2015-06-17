@@ -73,6 +73,7 @@ Source: [Wikipedia](https://en.wikipedia.org/wiki/Continuous_delivery)
 - http://cmme.org/tdumitrescu/blog/2014/02/node-sql-testing/
 - https://www.youtube.com/watch?v=CQ766-miGQ4&feature=youtu.be
 - https://github.com/kentcdodds/random-user-coverage
+    - https://www.youtube.com/watch?v=P-1ZZkpEmQA&feature=youtu.be
 - https://docs.angularjs.org/guide/unit-testing
 - http://angular-formly.com/#/example/other/testing
 - http://angular.github.io/protractor/#/
