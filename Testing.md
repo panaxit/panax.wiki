@@ -78,3 +78,4 @@ Source: [Wikipedia](https://en.wikipedia.org/wiki/Continuous_delivery)
 - http://angular-formly.com/#/example/other/testing
 - http://angular.github.io/protractor/#/
     - https://docs.angularjs.org/guide/e2e-testing
+- https://medium.com/@kentcdodds/continuous-delivery-3a4a55baa58a
