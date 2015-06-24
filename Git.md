@@ -20,5 +20,12 @@ Git website: [git-scm.com](http://git-scm.com/)
 - https://help.github.com/articles/duplicating-a-repository/
 - http://stackoverflow.com/questions/849308/pull-push-from-multiple-remote-locations/3195446#3195446
 
-# Semantic Versioning
+# Opinionated workflows
+
+## Semantic Versioning
 - http://semver.org/
+## Commits
+- https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit
+## GitFlow
+- https://github.com/nvie/gitflow
+- https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
