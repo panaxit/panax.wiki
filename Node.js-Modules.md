@@ -34,6 +34,18 @@
 
 # Testing
 
+## SuperTest
+> HTTP assertions made easy via super-agent.
+- https://github.com/visionmedia/supertest
+
+## Chai
+> Chai is a BDD / TDD assertion library for node and the browser that can be delightfully paired with any javascript testing framework.
+- http://chaijs.com/
+
+## Mocha
+> Mocha is a feature-rich JavaScript test framework running on node.js and the browser
+- http://mochajs.org/
+
 ## jasmine-node
 > Makes the jasmine spec framework available in node.js
 - https://github.com/mhevery/jasmine-node
