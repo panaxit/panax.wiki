@@ -28,6 +28,7 @@ Git website: [git-scm.com](http://git-scm.com/)
 ## Commits
 - https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit
 
-## GitFlow
+## Workflows
+- https://www.atlassian.com/git/tutorials/comparing-workflows
 - https://github.com/nvie/gitflow
-- https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
+- https://about.gitlab.com/2014/09/29/gitlab-flow/
