@@ -25,6 +25,7 @@ Jasmine website: [jasmine.github.io](http://jasmine.github.io/)
 - http://stackoverflow.com/questions/4904096/whats-the-difference-between-unit-functional-acceptance-and-integration-test
 - http://programmers.stackexchange.com/questions/48237/what-is-an-integration-test-exactly
 - http://en.wikipedia.org/wiki/Software_testing#Testing_levels
+- https://github.com/jedwood/api-testing-with-node
 
 ### Unit Testing
 
