@@ -27,6 +27,8 @@ Node.js website: [nodejs.org](http://nodejs.org/)
     - Solutions: [github.com/benoror/stream-adventure](https://github.com/benoror/stream-adventure)
 
 #### Advanced
+- https://nodesource.com/blog/understanding-the-nodejs-event-loop
+    - http://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/
 - https://docs.nodejitsu.com/articles/getting-started/control-flow/how-to-write-asynchronous-code
     - https://docs.nodejitsu.com/articles/getting-started/control-flow/what-are-callbacks
     - https://docs.nodejitsu.com/articles/getting-started/control-flow/what-are-event-emitters
