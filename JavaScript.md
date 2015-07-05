@@ -32,6 +32,7 @@ Further Reading:
 - http://yehudakatz.com/2011/08/12/understanding-prototypes-in-javascript/
 - http://docstore.mik.ua/orelly/webprog/jscript/ch08_07.htm
 - https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3
+- http://jstherightway.org/
 
 Async JS
 - https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
