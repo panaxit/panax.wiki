@@ -1,3 +1,5 @@
+- https://github.com/sindresorhus/awesome-nodejs
+
 [<img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/npm_logo.png">](https://www.npmjs.com/)
 
 # Node Package Manager (NPM)
