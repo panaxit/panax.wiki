@@ -1,5 +1,8 @@
 <img src="https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/js_logo.png" height="128" width="128">
 
+Awesome Javascript: A collection of awesome browser-side JavaScript libraries, resources and shiny things.
+> [github.com/sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript)
+
 Brief history of JavaScript
 > [foorious.com/articles/brief-history-of-javascript](http://foorious.com/articles/brief-history-of-javascript/?js)
 
