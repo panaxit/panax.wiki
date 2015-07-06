@@ -1,4 +1,4 @@
-- https://github.com/sorrycc/awesome-javascript
+- https://github.com/sindresorhus/awesome
 
 # Knowledge base (KB)
 
