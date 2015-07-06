@@ -1,5 +1,7 @@
 # Knowledge base (KB)
 
+- https://github.com/sorrycc/awesome-javascript
+
 - [[Agile|Agile]]
 - [General Programming](/panaxit/panax/wiki/General-Programming)
 - [[XML|XML]]
