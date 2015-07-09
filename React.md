@@ -9,6 +9,7 @@
 - http://blog.500tech.com/is-reactjs-fast/
 - https://github.com/kentcdodds/talks#using-reactjs-with-existing-angularjs-codebase
 - https://medium.com/@soska/i-think-i-finally-got-react-maybe-39259eba507f
+- http://reactfordesigners.com/labs/reactjs-introduction-for-people-who-know-just-enough-jquery-to-get-by/
 
 # Lectures
 
