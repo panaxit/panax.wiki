@@ -15,3 +15,7 @@
 
 - https://www.youtube.com/watch?v=z5e7kWSHWTg
 - https://www.youtube.com/watch?v=XQM0K6YG18s
+
+# Advanced
+
+- http://babeljs.io/blog/2015/06/07/react-on-es6-plus/
