@@ -1,7 +1,11 @@
 #### _Simplicity is the ultimate sophistication_. — Leonardo da Vinci
 
+[Don't Repeat Yourself (DRY)](http://programmer.97things.oreilly.com/wiki/index.php/Don't_Repeat_Yourself)
+> _Don't Repeat Yourself (DRY)_ is perhaps one of the most fundamental. The developer who learns to recognize duplication, and understands how to eliminate it through appropriate practice and proper abstraction, can produce much cleaner code than one who continuously infects the application with unnecessary repetition. --Dave Thomas
+
+
 [Technical Debt](http://c2.com/cgi/wiki?TechnicalDebt)
-> _TechnicalDebt_ is a measure of how untidy or out-of-date the development work area for a product is. --DaveSmith
+> _TechnicalDebt_ is a measure of how untidy or out-of-date the development work area for a product is. --Dave Smith
 
 [Separation Of Concerns](http://www.c2.com/cgi/wiki?SeparationOfConcerns)
 > _SeparationOfConcerns_ does not imply "disconnected". Database and Files are necessarily connected, but that doesn't mean they can't be separated. I'm separate from you, but we communicate.
