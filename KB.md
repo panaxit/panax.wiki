@@ -4,6 +4,7 @@
 
 - [[Agile|Agile]]
 - [General Programming](/panaxit/panax/wiki/General-Programming)
+- [Web Development](/panaxit/panax/wiki/Web-Development)
 - [[XML|XML]]
 - [[Databases|Databases]]
 - [[Version Control: Git|Git]]
