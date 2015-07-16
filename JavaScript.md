@@ -50,3 +50,9 @@ Overview of ECMAScript 6 features
 
 Javascript at 20
 - [brendaneich.github.io/ModernWeb.tw-2015](http://brendaneich.github.io/ModernWeb.tw-2015/)
+
+JavaScript The Right Way
+- [jstherightway.org](http://jstherightway.org/)
+
+The Basics Of ES6 Generators
+- [es6-generators](http://davidwalsh.name/es6-generators)
