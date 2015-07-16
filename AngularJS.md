@@ -15,6 +15,7 @@
 - https://www.codeschool.com/courses/shaping-up-with-angular-js
 - https://egghead.io/articles/new-to-angularjs-start-learning-here
 - https://egghead.io/technologies/angularjs?order=ASC
+- "AngularJS cookbook.pdf"
 
 #### More learning
 - https://www.youtube.com/watch?v=X0VsStcCCM8
@@ -25,10 +26,24 @@
 - http://www.jokecamp.com/blog/what-has-angularjs-ever-done-for-us/
 - https://thinkster.io/
 
+#### Directives, scopes
+
+- https://github.com/kentcdodds/talks#intro-to-angularjs
+- https://github.com/kentcdodds/talks#intro-to-angularjs-1
+- https://github.com/angular/angular.js/wiki/Understanding-Scopes
+- http://blog.carbonfive.com/2014/02/11/angularjs-scopes-an-introduction/
+- http://tutorials.jenkov.com/angularjs/scope-hierarchy.html
+- https://www.youtube.com/watch?v=ii7J-k661Zg&feature=youtu.be&a
+- https://www.youtube.com/watch?v=ii7J-k661Zg&feature=em-subs_digest
+- http://blog.thoughtram.io/angularjs/2015/01/02/exploring-angular-1.3-bindToController.html
+- https://www.airpair.com/angularjs/posts/ngmodeloptions-total-model-control?utm_content=buffer56ce4&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 ## Opinionated Style Guides
 
 - https://github.com/johnpapa/angular-styleguide
 - https://github.com/toddmotto/angularjs-styleguide
+- https://medium.com/@kentcdodds/newspaper-code-structure-8b4616af9539
+- https://medium.com/@kentcdodds/angular-newspaper-code-structure-19eee9e90e45
 
 ## Opinionated Articles
 - https://medium.com/opinionated-angularjs/scalable-code-organization-in-angularjs-9f01b594bf06
