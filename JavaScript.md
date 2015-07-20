@@ -36,6 +36,7 @@ Further Reading:
 - http://docstore.mik.ua/orelly/webprog/jscript/ch08_07.htm
 - https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3
 - http://jstherightway.org/
+- https://github.com/DrBoolean/mostly-adequate-guide
 
 Async JS
 - https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
