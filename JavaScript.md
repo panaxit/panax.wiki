@@ -37,6 +37,7 @@ Further Reading:
 - https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3
 - http://jstherightway.org/
 - https://github.com/DrBoolean/mostly-adequate-guide
+- https://github.com/ericelliott/essential-javascript-links#essential-javascript-links
 
 Async JS
 - https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
