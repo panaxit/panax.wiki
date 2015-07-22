@@ -21,6 +21,7 @@
 - https://egghead.io/lessons/angularjs-angular-2-template-syntax
 - http://jaysoo.ca/2015/03/30/container-component-pattern-in-angular-1/
 - https://medium.com/@tomastrajan/model-pattern-for-angular-js-67494389d6f
+- http://blog.ng-book.com/the-ultimate-guide-to-forms-in-angular-2/
 
 # ES6
 
