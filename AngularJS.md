@@ -42,6 +42,7 @@
 
 - https://github.com/johnpapa/angular-styleguide
 - https://github.com/toddmotto/angularjs-styleguide
+- https://github.com/mgechev/angularjs-in-patterns/blob/master/README.md
 - https://medium.com/@kentcdodds/newspaper-code-structure-8b4616af9539
 - https://medium.com/@kentcdodds/angular-newspaper-code-structure-19eee9e90e45
 
