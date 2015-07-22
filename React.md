@@ -2,6 +2,7 @@
 
 - https://facebook.github.io/react/
 - https://egghead.io/series/build-your-first-react-js-application
+- https://egghead.io/lessons/react-react-in-7-minutes
 
 # Articles
 
