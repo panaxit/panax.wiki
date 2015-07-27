@@ -42,6 +42,10 @@ Further Reading:
 Async JS
 - https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
 
+# Tooling
+
+- http://reactkungfu.com/2015/07/the-hitchhikers-guide-to-modern-javascript-tooling/
+
 # ES6
 
 Using ECMAScript 6 today
