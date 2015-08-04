@@ -28,6 +28,7 @@ Javascript World Domination
 > [medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070](https://medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070)
 
 Further Reading:
+- http://davidwalsh.name/frontend-masters
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript
 - http://en.wikipedia.org/wiki/JavaScript
