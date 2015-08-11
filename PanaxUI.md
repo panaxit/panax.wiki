@@ -1,3 +1,3 @@
-PanaxUI is a generator of business applications built on top of [[PanaxDB|PanaxDB]]
+PanaxUI is an application stack built on top of [[PanaxDB|PanaxDB]]
 
-It consist of an API layer (Backend) and a GUI (Frontend)
+It consist of a DB Driver, API layer (Backend) and a GUI (Frontend)
