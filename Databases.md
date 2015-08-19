@@ -6,3 +6,6 @@
 
 [ACID](http://en.wikipedia.org/wiki/ACID)
 > ACID (Atomicity, Consistency, Isolation, Durability) is a set of properties that guarantee that database transactions are processed reliably. In the context of databases, a single logical operation on the data is called a transaction. 
+
+[How does a relational database work](http://coding-geek.com/how-databases-work/)
+> Are relational databases too old and too boring to be explained outside of university courses, research papers and books?
