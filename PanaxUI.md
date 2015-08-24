@@ -8,4 +8,4 @@ It consist of a DB Driver, API layer (Backend) and a GUI (Frontend)
 
 ### Component Architecture
 
-![Diagram_PanaxUI-AngularJS](https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/Diagram_PanaxUI-AngularJS.png)
+[![Diagram_PanaxUI-AngularJS](https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/Diagram_PanaxUI-AngularJS.png)](https://raw.githubusercontent.com/panaxit/panax/master/wiki_resources/Diagram_PanaxUI-AngularJS.png)
