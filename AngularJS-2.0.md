@@ -30,3 +30,4 @@
 # Migration
 
 - http://angularjs.blogspot.mx/2015/08/angular-1-and-angular-2-coexistence.html
+- https://docs.google.com/document/d/1xvBZoFuNq9hsgRhPPZOJC-Z48AHEbIBPlOCBTSD8m0Y/mobilebasic
