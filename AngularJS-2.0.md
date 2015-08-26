@@ -26,3 +26,7 @@
 # ES6
 
 - http://www.2ality.com/2014/08/es6-today.html
+
+# Migration
+
+- http://angularjs.blogspot.mx/2015/08/angular-1-and-angular-2-coexistence.html
