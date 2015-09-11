@@ -7,6 +7,8 @@
 - [Web Development](/panaxit/panax/wiki/Web-Development)
 - [[XML|XML]]
 - [[Databases|Databases]]
+  - [[MS SQLServer|MSSQL]]
+  - [[PostgreSQL|PostgreSQL]]
 - [[Version Control: Git|Git]]
 - [[Testing & Quality Assurance|Testing]]
 - [JavaScript](/panaxit/panax/wiki/JavaScript)
