@@ -27,6 +27,7 @@ Git website: [git-scm.com](http://git-scm.com/)
 
 ## Commits
 - https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit
+- http://chris.beams.io/posts/git-commit/
 
 ## Workflows
 - https://www.atlassian.com/git/tutorials/comparing-workflows
