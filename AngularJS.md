@@ -25,6 +25,7 @@
 - http://joelhooks.com/blog/2013/05/22/lessons-learned-kicking-off-an-angularjs-project/
 - http://www.jokecamp.com/blog/what-has-angularjs-ever-done-for-us/
 - https://thinkster.io/
+- http://jimhoskins.com/2012/12/17/angularjs-and-apply.html
 
 #### Directives, scopes
 
