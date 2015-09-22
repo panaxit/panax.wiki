@@ -8,9 +8,15 @@ Homepage: http://webpack.github.io/
 
 ## Webpack + Angular
 
-* https://egghead.io/series/angular-and-webpack-for-modular-applications
-* http://www.shmck.com/webpack-angular-part-3/
 * http://angular-tips.com/blog/2015/06/using-angular-1-dot-x-with-es6-and-webpack/
+* http://www.shmck.com/webpack-angular-part-1/
+  * http://www.shmck.com/webpack-angular-part-2/
+  * http://www.shmck.com/webpack-angular-part-3/
+* https://egghead.io/series/angular-and-webpack-for-modular-applications
+  * https://github.com/Foxandxss/angular-webpack-workflow
+  * https://github.com/angular-tips/webpack-demo
+  * https://github.com/Foxandxss/GermanWords-ng1-webpack
+  * https://github.com/gabel/karma-webpack-example
 
 ## Related
 
