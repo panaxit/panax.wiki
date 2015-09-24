@@ -48,6 +48,9 @@ Async JS
 Classical Inheritance is Obsolete - How to Think in Prototypal OO
 > https://vimeo.com/69255635
 
+Composition over Inheritance
+> https://youtu.be/wfMtDGfHWpA
+
 # Tooling
 
 - http://reactkungfu.com/2015/07/the-hitchhikers-guide-to-modern-javascript-tooling/
