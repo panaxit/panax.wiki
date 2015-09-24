@@ -43,6 +43,11 @@ Further Reading:
 Async JS
 - https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
 
+# Videos
+
+Classical Inheritance is Obsolete - How to Think in Prototypal OO
+> https://vimeo.com/69255635
+
 # Tooling
 
 - http://reactkungfu.com/2015/07/the-hitchhikers-guide-to-modern-javascript-tooling/
