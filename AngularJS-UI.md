@@ -9,6 +9,9 @@
 - http://bower.io/search/?q=angular-bootstrap
 - http://vitalflux.com/angular-ui-bootstrap-hello-world-code-example/
 
+## Layout
+- http://angular-ui.github.io/ui-layout/
+
 ## Mobile
 - http://ionicframework.com/
 - http://mobileangularui.com/
