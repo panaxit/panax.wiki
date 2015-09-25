@@ -54,6 +54,7 @@
 - https://medium.com/@mattlanham/authentication-with-angularjs-4e927af3a15f
 - http://www.frederiknakstad.com/2013/01/21/authentication-in-single-page-applications-with-angular-js/
 - http://brewhouse.io/blog/2014/12/09/authentication-made-simple-in-single-page-angularjs-applications.html
+- http://toddmotto.com/rethinking-angular-js-controllers/
 
 ## Tooling
 - http://yeoman.io/
