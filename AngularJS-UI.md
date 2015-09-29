@@ -1,8 +1,12 @@
 # AngularJS UI
 
+## Paid Solutions
+- http://demos.telerik.com/kendo-ui/
+
 ## Bootstrap
 - http://angular-ui.github.io  (Bootstrap 3.x directives)
 - http://mgcrea.github.io/angular-strap/ (Bootstrap 3.x directives)
+- http://demos.telerik.com/kendo-ui/bootstrap/
 - https://docs.angularjs.org/guide/bootstrap
 - https://scotch.io/tutorials/how-to-correctly-use-bootstrapjs-and-angularjs-together
 - http://angular-ui.github.io/bootstrap/
@@ -49,6 +53,8 @@
 # Grids
 - http://ui-grid.info/
 - http://www.angulargrid.com/
+- http://demos.telerik.com/kendo-ui/grid/index
+- http://dgrid.io/
 
 # Misc
 
