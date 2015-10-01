@@ -56,6 +56,11 @@
 - http://demos.telerik.com/kendo-ui/grid/index
 - http://dgrid.io/
 
+### Not AngularJS-based
+
+- https://github.com/mleibman/SlickGrid
+- http://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/
+
 # Misc
 
 ## Gantt
