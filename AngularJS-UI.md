@@ -53,6 +53,7 @@
 # Grids
 - http://ui-grid.info/
 - http://www.angulargrid.com/
+  - http://www.ag-grid.com/why-the-world-needed-another-angularjs-grid/
 - http://demos.telerik.com/kendo-ui/grid/index
 - http://dgrid.io/
 
