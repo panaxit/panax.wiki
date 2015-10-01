@@ -33,3 +33,7 @@
 - http://angularjs.blogspot.mx/2015/08/angular-1-and-angular-2-coexistence.html
 - https://docs.google.com/document/d/1xvBZoFuNq9hsgRhPPZOJC-Z48AHEbIBPlOCBTSD8m0Y/mobilebasic
 - http://www.codelord.net/2015/09/10/angular-2-migration-path-what-we-know/
+
+## 3rd Party
+
+- http://www.ag-grid.com/embracing-the-future-with-angularjs2-web-components-and-ag-grid/
