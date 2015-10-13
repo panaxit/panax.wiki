@@ -27,6 +27,9 @@ You Don't Know JS
 Javascript World Domination
 > [medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070](https://medium.com/@slsoftworks/javascript-world-domination-af9ca2ee5070)
 
+12 Rules for Professional JavaScript in 2015
+> [medium.com/@housecor/12-rules-for-professional-javascript-in-2015](https://medium.com/@housecor/12-rules-for-professional-javascript-in-2015-f158e7d3f0fc)
+
 Further Reading:
 - http://davidwalsh.name/frontend-masters
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
