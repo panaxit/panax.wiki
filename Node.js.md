@@ -36,6 +36,8 @@ Node.js website: [nodejs.org](http://nodejs.org/)
 - https://blog.domenic.me/youre-missing-the-point-of-promises/
 
 ## Writing reusable, modular code
+- http://bites.goodeggs.com/posts/export-this/
+- https://darrenderidder.github.io/talks/ModulePatterns
 - http://strongloop.com/strongblog/modular-node-js-express/
 - http://blog.mixu.net/2011/02/02/essential-node-js-patterns-and-snippets/
 - http://blog.ragingflame.co.za/2015/4/1/how-i-build-nodejs-applications
