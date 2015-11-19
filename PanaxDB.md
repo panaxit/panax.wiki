@@ -11,3 +11,5 @@ Similar alternatives:
 
 - http://en.wikipedia.org/wiki/Entity_Framework
 - http://en.wikipedia.org/wiki/Open_Data_Protocol
+
+# Installation
