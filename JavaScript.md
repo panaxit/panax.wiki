@@ -45,6 +45,7 @@ Further Reading:
 
 Async JS
 - https://www.youtube.com/watch?v=8aGhZQkoFbQ&feature=youtu.be
+- http://robotlolita.me/2015/11/15/how-do-promises-work.html
 
 # Videos
 
