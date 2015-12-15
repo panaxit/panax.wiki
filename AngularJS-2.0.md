@@ -23,6 +23,7 @@
 - https://medium.com/@tomastrajan/model-pattern-for-angular-js-67494389d6f
 - http://blog.ng-book.com/the-ultimate-guide-to-forms-in-angular-2/
 - http://angular-tips.com/blog/2015/06/why-will-angular-2-rock/
+- **http://angularjs.blogspot.fr/2015/12/angular-2-beta.html**
 
 # ES6
 
