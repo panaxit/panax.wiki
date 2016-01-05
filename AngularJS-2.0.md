@@ -25,6 +25,7 @@
 - http://angular-tips.com/blog/2015/06/why-will-angular-2-rock/
 - **http://angularjs.blogspot.fr/2015/12/angular-2-beta.html**
 - http://julienrenaux.fr/2015/11/30/angular2-series-introduction/
+    - https://github.com/shprink/angular2-nobullshit-boilerplate
     - http://julienrenaux.fr/2015/12/25/angular2-series-routing/
 
 # ES6
