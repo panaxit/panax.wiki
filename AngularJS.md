@@ -72,4 +72,3 @@
 - http://toddmotto.com/angular-component-method-back-ported-to-1.3/
 - https://medium.com/google-developer-experts/angular-new-features-in-angularjs-1-5-24f9b503af15#.1f3h4dw6a
 - http://www.codelord.net/2015/12/17/angulars-component-what-is-it-good-for/
-- https://medium.com/google-developer-experts/angular-new-features-in-angularjs-1-5-24f9b503af15#.b1x4pxscl
