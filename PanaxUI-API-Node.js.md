@@ -42,7 +42,7 @@ libxslt depends on libxmljs, a library with native LibXML bindings, which in tur
 
 # 4. Configure `config/panax.js`
 
-See: [Kitchensink config example](https://github.com/panaxit/panax/blob/master/wiki_resources/config/panax.js)
+See: [Kitchensink config example](https://github.com/panaxit/panax/blob/master/wiki_resources/config)
 
 # 5. Run PanaxUI API server
 
