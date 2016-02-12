@@ -1,6 +1,6 @@
 # Deployment
 
-- Environments & Shipping
+- Environments
 - Continuos Integration
 - Running Demos
 	- [[Kitchen Sink|Kitchen-Sink]]
