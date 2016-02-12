@@ -4,7 +4,13 @@ Kitchen Sink is a developer companion application, showcasing the use of nearly 
 
 - API calls
 - Control Types
-    - Views: Grids, Forms, ...
+    - Views:
+      - Grids
+      - Forms
+      - Cards
+      - Nested Views
+      - Master-Detail
+      - Template
     - Controls: ...
 
 # Deployment Recipe (docker-like)
