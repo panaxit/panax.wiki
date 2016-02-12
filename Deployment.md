@@ -1,7 +1,7 @@
 # Deployment
 
-- Environments
-- Continuos Integration
-- Running Demos
+- [[Continuos Integration]]
+- [[Environments]]
+- Demos
 	- [[Kitchen Sink|Kitchen-Sink]]
 	- [[Human Talent|Human-Talent]]
