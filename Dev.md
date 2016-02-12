@@ -1,4 +1,4 @@
-# Development Env's
+# Development Env
 
 - Setup
 	- [[PanaxDB Engine|PanaxDB-Engine]]
