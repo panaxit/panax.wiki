@@ -1,46 +1,17 @@
 # 1. Clone Git
 
-    git clone https://.../panaxui-angularjs.git
+    $ git clone https://github.com/panaxit/panaxui-angularjs.git
 
 # 2. Install dependencies
 
-    npm install
+    $ npm install
 
-    bower install
+# 4. Build & Watch
 
-# 4. Build & Test
-
-    grunt test
-
-If all tests passed grunt will build the application under `dist` directory
+    $ npm run build:watch
 
 # 3. Configure (in the backend)
 
 #### `panaxui-api-node/config/panax.js` 
 
-	/**
-	 * PanaxUI
-	 */
-	exports.ui = {
-
-		hostname: 'localhost',
-		port: 3000,
-		username: '<USERNAME>',
-		password: '<PASSWORD>',
-
-		enabled_guis: [ 
-			'ng'
-		],
-
-		guis: {
-		    // AngularJS
-			ng: {
-				root: path.join(__dirname, '..', '..', 'panaxui-angularjs', 'app', 'dist'),
-				other: []
-			}
-		}
-	};
-
-# 4. Try AngularJS GUI webserver
-
-Open in your browser: <http://localhost:3000/gui/ng>
+See: [Kitchensink config example](https://github.com/panaxit/panax/blob/master/wiki_resources/config)
