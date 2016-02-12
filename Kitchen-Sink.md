@@ -24,7 +24,7 @@ Latest: [Kitchensink-0.0.1.zip](https://github.com/panaxit/kitchensink-datamodel
 > `C:\kitchensink-datamodel\App_Data\data.mdf`
 > `C:\kitchensink-datamodel\App_Data\data_log.ldf`
 
-## 2. Backend (PanaxUI)
+## 2. Backend
 
 ### 2.1. PanaxJS Driver (Optional)
 
@@ -42,6 +42,12 @@ Clone & Run: [PanaxUI API Instructions](https://github.com/panaxit/panax/wiki/Pa
 
     $ npm link panaxjs
 
-### 2.3. Assets
+## 3. Assets
 
 Unpack [templates](https://github.com/panaxit/kitchensink-datamodel/blob/master/Backup/Kitchensink-assets-templates-0.0.1.zip) and [uploads](https://github.com/panaxit/kitchensink-datamodel/blob/master/Backup/Kitchensink-assets-uploads-0.0.1.zip) assets to `panaxui-nodejs/templates` and `panaxui-nodejs/public/uploads` respectively
+
+## 4. Frontend
+
+### 4.1. PanaxUI GUI AngularJS
+
+Clone & Run: [PanaxUI GUI AngularJS Instructions](https://github.com/panaxit/panax/wiki/PanaxUI-GUI-AngularJS)
