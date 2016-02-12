@@ -51,3 +51,19 @@ See: [Kitchensink config example](https://github.com/panaxit/panax/blob/master/w
 or use **forever**:
 
     $ npm run start:forever
+
+# 6. Unit / Integration Tests
+
+    $ npm test
+
+or test **remote**:
+
+    $ npm run test:remote
+
+# 7. ESLint (Linter)
+
+    $ npm run eslint
+
+# 8. Commit Changes
+
+    $ npm run commit
