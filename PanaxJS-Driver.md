@@ -32,3 +32,15 @@ NPM Dependencies listed in package.json, to be installed locally:
 # 4. Configure `config/panax.js`
 
 See: [Kitchensink config example](https://github.com/panaxit/panax/blob/master/wiki_resources/config)
+
+# 5. Unit / Integration Tests
+
+    $ npm test
+
+# 6. ESLint (Linter)
+
+    $ npm run eslint
+
+# 7. Commit Changes
+
+    $ npm run commit
