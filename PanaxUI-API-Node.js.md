@@ -1,35 +1,33 @@
-# 1. Clone Git
+# 1. Clone Git Repo
 
-    git clone https://.../panaxui-nodejs.git
+    $ git clone https://github.com/panaxit/panaxui-nodejs.git
+    $ cd panaxui-nodejs
 
 # 2. Install Node.js
 
-Install Node.js in the server (in case you haven't):
+In case you haven't, install Node.js in the server:
 
-> Tested versions: 
-> - (15.01.2015)
->     - Windows 7: **v0.10.35** (**32bit**)
-> - (30.01.2015)
->     - Windows 7: **v0.10.36** (**32bit**)
+> Supprted LTS versions: 
+>  - Linux/OSX: >= **v0.12.*** (**64bit**)
+>  - Windows 7: >= **v0.10.36** (**32bit**)
 
-### **NVM:**
+More info: https://github.com/nodejs/LTS
+
+### Preffered method: **NVM**
 > - Unix: [nvm](https://github.com/creationix/nvm)
 > - Windows: [nvmw](https://github.com/hakobera/nvmw) / [nvm-windows](https://github.com/coreybutler/nvm-windows)
 
 ### **Direct download:**
 >  [nodejs.org/download](http://nodejs.org/download/)
 
-### Docker Container
-> Pending
-
-### Vagrant VM
+### Docker Container / Vagrant VM
 > Pending
 
 # 3. Install Modules
 
-Dependencies listed in package.json, to be installed locally:
+NPM Dependencies listed in package.json, to be installed locally:
 
-    npm install
+    $ npm install
 
 ### **libxslt** extra dependencies:
 
@@ -44,28 +42,12 @@ libxslt depends on libxmljs, a library with native LibXML bindings, which in tur
 
 # 4. Configure `config/panax.js`
 
-	/**
-	 * PanaxDB
-	 */
-	exports.db = {
-		server: '<HOSTNAME>',
-		database: '<DB_NAME>',
-		user: '<USERNAME>',
-		password: '<PASSWORD>'
-	};
+See: (Kitchensink config example)[https://github.com/panaxit/panax/blob/master/wiki_resources/config/panax.js]
 
 # 5. Run PanaxUI API server
 
-     DEBUG=express:* node ./bin/www
-
-or use **nodemon**:
-
-    DEBUG=express:* nodemon -i cache ./bin/www
+     $ npm run start
 
 or use **forever**:
 
-    forever start ./bin/www
-
-## Verify API
-
-Open in your browser: <http://localhost:3000/api>
+    $ npm run start:forever
