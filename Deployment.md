@@ -2,6 +2,6 @@
 
 - [[Continuos Integration]]
 - [[Environments]]
-- Demos
+- Demos Deployment Recipes
 	- [[Kitchen Sink|Kitchen-Sink]]
 	- [[Human Talent|Human-Talent]]
