@@ -27,8 +27,8 @@ Kitchen Sink is a developer companion application, showcasing the use of nearly 
 Latest: [Kitchensink-0.0.1.zip](https://github.com/panaxit/kitchensink-datamodel/blob/master/Backup/Kitchensink-0.0.1.zip)
 
 > Restore files inside the `App_Data` directory, example:
-> `C:\kitchensink-datamodel\App_Data\data.mdf`
-> `C:\kitchensink-datamodel\App_Data\data_log.ldf`
+> - `C:\kitchensink-datamodel\App_Data\data.mdf`
+> - `C:\kitchensink-datamodel\App_Data\data_log.ldf`
 
 ## 2. Backend
 
